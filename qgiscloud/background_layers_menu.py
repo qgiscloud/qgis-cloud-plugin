@@ -142,8 +142,7 @@ class BackgroundLayersMenu(QMenu):
                 ])),
                 ("USA", OrderedDict([
                     ("USGS Topographic", "https://basemap.nationalmap.gov/arcgis/rest/services/USGSTopo/MapServer/tile/{z}/{y}/{x}"),
-                    ("USGS Imagery", "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/tile/{z}/{y}/{x}"),
-                    ("USGS Imagery Topographic", "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryTopo/MapServer/tile/{z}/{y}/{x}")
+                    ("USGS Imagery", "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/tile/{z}/{y}/{x}")
                 ])),
             ])),
             ("OpenTopoMap", OrderedDict([
