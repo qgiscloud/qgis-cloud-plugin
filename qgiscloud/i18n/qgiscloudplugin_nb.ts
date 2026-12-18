@@ -216,6 +216,173 @@ Sjekk følgende punkter:&lt;br&gt;&lt;br&gt;
         <translation>Brukeren %s er slettet.</translation>
     </message>
 </context><context>
+    <name>ProjectValidator</name>
+    <message>
+        <location filename="../project_validator.py" line="53" />
+        <source>group</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="53" />
+        <source>layer</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="54" />
+        <source>in group '{}'</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="54" />
+        <source>at the top level</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="66" />
+        <source>The project has no valid CRS.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="67" />
+        <source>Set a CRS in Project &gt; Properties &gt; CRS.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="69" />
+        <source>The project uses a user-defined CRS, which is not supported.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="70" />
+        <source>Choose a standard CRS in Project &gt; Properties &gt; CRS.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="73" />
+        <source>These layers use a user-defined CRS, which is not supported:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="74" />
+        <source>Set a standard CRS in the layer properties.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="86" />
+        <source>Some layers or groups have no name. The web map cannot be created:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="87" />
+        <source>Give every layer and group a name in the Layers panel.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="91" />
+        <source>These layer names contain characters that are not allowed ( , . ; : + / ' ):</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="92" />
+        <source>Rename the layers, or set a short name in Layer properties &gt; QGIS Server.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="96" />
+        <source>These layer and/or group names are used more than once:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="97" />
+        <source>Give every layer and group a unique name.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="101" />
+        <source>These WMS layer names (short names) are not unique:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="103" />
+        <source>Make the short names unique in Layer properties &gt; QGIS Server &gt; Short name.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="107" />
+        <source>A layer or group has the same name as the map ('{}'). The web map cannot be created.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="108" />
+        <source>Rename the layer/group, or save the project under a different file name (the map name is the file name).</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="136" />
+        <source>Check the names and short names of layers and groups.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="141" />
+        <source>Rename the layer/group, or change the project short name/title in Project &gt; Properties &gt; QGIS Server.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="144" />
+        <source>Set the encoding in Layer properties &gt; Source &gt; Data source encoding.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="146" />
+        <source>Check the settings in Project &gt; Properties &gt; QGIS Server.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="155" />
+        <source>'Use layer ids as names' is enabled, which is not properly supported by the web map.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="156" />
+        <source>Disable it in Project &gt; Properties &gt; QGIS Server &gt; WMS.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="164" />
+        <source>These print layouts have no map item and will not be available for printing in the web map:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="165" />
+        <source>Add a map item to the layout, or delete layouts you do not need.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="176" />
+        <source>The background layer '{}' has a different CRS than the map, so the web map will be slow.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="177" />
+        <source>Set the map CRS to {} in Project &gt; Properties &gt; CRS.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="195" />
+        <source>Must be fixed before publishing</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="196" />
+        <source>Warnings</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="210" />
+        <source> and {} more</source>
+        <translation type="unfinished" />
+    </message>
+</context><context>
     <name>QgisCloudPlugin</name>
     <message>
         <location filename="../qgiscloudplugin.py" line="74" />
@@ -224,7 +391,7 @@ Sjekk følgende punkter:&lt;br&gt;&lt;br&gt;
     </message>
     <message>
         <location filename="../qgiscloudplugin.ui" line="0" />
-        <location filename="../qgiscloudplugindialog.py" line="540" />
+        <location filename="../qgiscloudplugindialog.py" line="541" />
         <source>Upload Data</source>
         <translation>Last opp data</translation>
     </message>
@@ -452,142 +619,142 @@ p, li { white-space: pre-wrap; }
 </context><context>
     <name>QgisCloudPluginDialog</name>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="215" />
+        <location filename="../qgiscloudplugindialog.py" line="216" />
         <source>Privacy Policy</source>
         <translation>Personvernerklæring</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="306" />
+        <location filename="../qgiscloudplugindialog.py" line="307" />
         <source>You can open the &lt;a href='{}'&gt; online documentation&lt;/a&gt; here.</source>
         <translation>Du kan åpne &lt;a href='{}'&gt;nettdokumentasjonen&lt;/a&gt; her.</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1272" />
-        <location filename="../qgiscloudplugindialog.py" line="670" />
-        <location filename="../qgiscloudplugindialog.py" line="663" />
-        <location filename="../qgiscloudplugindialog.py" line="355" />
+        <location filename="../qgiscloudplugindialog.py" line="1174" />
+        <location filename="../qgiscloudplugindialog.py" line="671" />
+        <location filename="../qgiscloudplugindialog.py" line="664" />
+        <location filename="../qgiscloudplugindialog.py" line="356" />
         <source>QGIS Cloud</source>
         <translation>QGIS Cloud</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="356" />
+        <location filename="../qgiscloudplugindialog.py" line="357" />
         <source>The map name has been changed to '{name}' to conform to allowed characters ({allowed_chars}).</source>
         <translation>Kartnavnet er endret til '{name}' slik at det bare inneholder tillatte tegn ({allowed_chars}).</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="427" />
+        <location filename="../qgiscloudplugindialog.py" line="428" />
         <source>Welcome to QGIS Cloud</source>
         <translation>Velkommen til QGIS Cloud</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="441" />
+        <location filename="../qgiscloudplugindialog.py" line="442" />
         <source>Publish, manage and share your QGIS projects online.</source>
         <translation>Publiser, administrer og del QGIS-prosjektene dine på nettet.</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="466" />
+        <location filename="../qgiscloudplugindialog.py" line="467" />
         <source>Sign up</source>
         <translation>Registrer deg</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="616" />
+        <location filename="../qgiscloudplugindialog.py" line="617" />
         <source>Accept new Privacy Policy</source>
         <translation>Godta ny personvernerklæring</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="617" />
+        <location filename="../qgiscloudplugindialog.py" line="618" />
         <source>Due to the GDPR qgiscloud.com has a new &lt;a href='http://qgiscloud.com/en/pages/privacy'&gt; Privacy Policy &lt;/a&gt;.
                                 To continue using qgiscloud.com, you must accept the new policy. </source>
         <translation>På grunn av GDPR har qgiscloud.com en ny &lt;a href='http://qgiscloud.com/en/pages/privacy'&gt;personvernerklæring&lt;/a&gt;. For å fortsette å bruke qgiscloud.com må du godta den nye erklæringen. </translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="638" />
+        <location filename="../qgiscloudplugindialog.py" line="639" />
         <source>New Version</source>
         <translation>Ny versjon</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="638" />
+        <location filename="../qgiscloudplugindialog.py" line="639" />
         <source>New plugin release {version} is available! Please upgrade the QGIS Cloud plugin.</source>
         <translation>Ny versjon {version} av programtillegget er tilgjengelig! Oppgrader programtillegget QGIS Cloud.</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="645" />
+        <location filename="../qgiscloudplugindialog.py" line="646" />
         <source>Logged in as {0} ({1})</source>
         <translation>Logget inn som {0} ({1})</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="657" />
-        <location filename="../qgiscloudplugindialog.py" line="650" />
+        <location filename="../qgiscloudplugindialog.py" line="658" />
+        <location filename="../qgiscloudplugindialog.py" line="651" />
         <source>Logged in as {0} ({1})
 Paid until: {2}</source>
         <translation>Logget inn som {0} ({1})
 Betalt til: {2}</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="664" />
+        <location filename="../qgiscloudplugindialog.py" line="665" />
         <source>Logged in as {0}</source>
         <translation>Logget inn som {0}</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="670" />
+        <location filename="../qgiscloudplugindialog.py" line="671" />
         <source>Unsupported versions detected. Please check your versions first!</source>
         <translation>Fant versjoner som ikke støttes. Sjekk versjonene dine først!</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="679" />
+        <location filename="../qgiscloudplugindialog.py" line="680" />
         <source>Account Disabled</source>
         <translation>Kontoen er deaktivert</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="680" />
+        <location filename="../qgiscloudplugindialog.py" line="681" />
         <source>Account {username} is disabled! Please contact support@qgiscloud.com</source>
         <translation>Kontoen {username} er deaktivert! Kontakt support@qgiscloud.com</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="701" />
-        <location filename="../qgiscloudplugindialog.py" line="696" />
-        <location filename="../qgiscloudplugindialog.py" line="684" />
+        <location filename="../qgiscloudplugindialog.py" line="702" />
+        <location filename="../qgiscloudplugindialog.py" line="697" />
+        <location filename="../qgiscloudplugindialog.py" line="685" />
         <source>Login failed</source>
         <translation>Innlogging mislyktes</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="685" />
+        <location filename="../qgiscloudplugindialog.py" line="686" />
         <source>Invalid authentication token</source>
         <translation>Ugyldig autentiseringstoken</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="687" />
+        <location filename="../qgiscloudplugindialog.py" line="688" />
         <source>Login for user {username} failed</source>
         <translation>Innlogging for brukeren {username} mislyktes</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="691" />
+        <location filename="../qgiscloudplugindialog.py" line="692" />
         <source>Wrong user name or password</source>
         <translation>Feil brukernavn eller passord</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="697" />
+        <location filename="../qgiscloudplugindialog.py" line="698" />
         <source>Login failed: %s</source>
         <translation>Innlogging mislyktes: %s</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="709" />
-        <location filename="../qgiscloudplugindialog.py" line="702" />
+        <location filename="../qgiscloudplugindialog.py" line="710" />
+        <location filename="../qgiscloudplugindialog.py" line="703" />
         <source>Could not access {url}. Please check that the URL is written correctly. The error: was '{e}'</source>
         <translation>Fikk ikke tilgang til {url}. Sjekk at URL-en er skrevet riktig. Feilen var: '{e}'</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="708" />
+        <location filename="../qgiscloudplugindialog.py" line="709" />
         <source>Could not resolve Host Name</source>
         <translation>Kunne ikke slå opp vertsnavnet</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="719" />
+        <location filename="../qgiscloudplugindialog.py" line="720" />
         <source>No Database</source>
         <translation>Ingen database</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="720" />
+        <location filename="../qgiscloudplugindialog.py" line="721" />
         <source>
 To work with QGIS Cloud you need at least one QGIS Cloud database. Creating a database can take a few minutes, please be patient.
 
@@ -600,171 +767,138 @@ Vil du opprette en ny database nå?
 </translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1211" />
-        <location filename="../qgiscloudplugindialog.py" line="756" />
+        <location filename="../qgiscloudplugindialog.py" line="757" />
         <source>Warning!</source>
         <translation>Advarsel!</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="756" />
+        <location filename="../qgiscloudplugindialog.py" line="757" />
         <source>Number of %s permitted databases exceeded! Please upgrade your account!</source>
         <translation>Antallet tillatte databaser (%s) er overskredet! Oppgrader kontoen din!</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1229" />
-        <location filename="../qgiscloudplugindialog.py" line="975" />
-        <location filename="../qgiscloudplugindialog.py" line="795" />
-        <location filename="../qgiscloudplugindialog.py" line="778" />
+        <location filename="../qgiscloudplugindialog.py" line="976" />
+        <location filename="../qgiscloudplugindialog.py" line="796" />
+        <location filename="../qgiscloudplugindialog.py" line="779" />
         <source>Warning</source>
         <translation>Advarsel</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="779" />
+        <location filename="../qgiscloudplugindialog.py" line="780" />
         <source>You have layers from database "{name}" loaded in your project! Do you want to remove them before you delete database "{name}"?</source>
         <translation>Prosjektet ditt har lag fra databasen "{name}"! Vil du fjerne dem før du sletter databasen "{name}"?</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="795" />
+        <location filename="../qgiscloudplugindialog.py" line="796" />
         <source>Deletion of database "{name}" interrupted!</source>
         <translation>Slettingen av databasen "{name}" ble avbrutt!</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="800" />
+        <location filename="../qgiscloudplugindialog.py" line="801" />
         <source>Delete QGIS Cloud database.</source>
         <translation>Slett QGIS Cloud-database.</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="802" />
+        <location filename="../qgiscloudplugindialog.py" line="803" />
         <source>Do you want to delete the database "%s"?</source>
         <translation>Vil du slette databasen "%s"?</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="896" />
+        <location filename="../qgiscloudplugindialog.py" line="897" />
         <source>No databases</source>
         <translation>Ingen databaser</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="908" />
+        <location filename="../qgiscloudplugindialog.py" line="909" />
         <source>Select database</source>
         <translation>Velg database</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1704" />
-        <location filename="../qgiscloudplugindialog.py" line="1687" />
-        <location filename="../qgiscloudplugindialog.py" line="930" />
+        <location filename="../qgiscloudplugindialog.py" line="1606" />
+        <location filename="../qgiscloudplugindialog.py" line="1589" />
+        <location filename="../qgiscloudplugindialog.py" line="931" />
         <source>Save Project</source>
         <translation>Lagre prosjekt</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="931" />
+        <location filename="../qgiscloudplugindialog.py" line="932" />
         <source>Your actual project has changes. Do you want to save the project?</source>
         <translation>Det gjeldende prosjektet har endringer. Vil du lagre prosjektet?</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="951" />
+        <location filename="../qgiscloudplugindialog.py" line="952" />
         <source>Delete QGIS Cloud map.</source>
         <translation>Slett QGIS Cloud-kart.</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="953" />
+        <location filename="../qgiscloudplugindialog.py" line="954" />
         <source>Do you want to delete the map "%s"?</source>
         <translation>Vil du slette kartet "%s"?</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="975" />
+        <location filename="../qgiscloudplugindialog.py" line="976" />
         <source>Deletion of map "{name}" interrupted!</source>
         <translation>Slettingen av kartet "{name}" ble avbrutt!</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1086" />
+        <location filename="../qgiscloudplugindialog.py" line="1087" />
         <source>Project Modified</source>
         <translation>Prosjektet er endret</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1087" />
+        <location filename="../qgiscloudplugindialog.py" line="1088" />
         <source>The project has been modified.</source>
         <translation>Prosjektet er endret.</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1089" />
+        <location filename="../qgiscloudplugindialog.py" line="1090" />
         <source>The project needs to be saved before it can be published. Proceed?</source>
         <translation>Prosjektet må lagres før det kan publiseres. Vil du fortsette?</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1166" />
-        <source>The project has an unknown CRS. Please set a valid map CRS in Project-&gt;Properties...-&gt;CRS before publishing!</source>
-        <translation>Prosjektet har et ukjent KRS. Angi et gyldig KRS for kartet under Prosjekt -&gt; Egenskaper … -&gt; KRS før publisering!</translation>
+        <location filename="../qgiscloudplugindialog.py" line="1112" />
+        <source>Project cannot be published yet</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1170" />
-        <source>The project has a user defined CRS. The use of user defined CRS is not supported. Please correct the project CRS before publishing!</source>
-        <translation>Prosjektet har et brukerdefinert KRS, som ikke støttes. Rett prosjektets KRS før publisering!</translation>
+        <location filename="../qgiscloudplugindialog.py" line="1114" />
+        <source>Please fix the problems above, save the project and publish again.</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1733" />
-        <location filename="../qgiscloudplugindialog.py" line="1254" />
-        <location filename="../qgiscloudplugindialog.py" line="1202" />
-        <location filename="../qgiscloudplugindialog.py" line="1195" />
-        <location filename="../qgiscloudplugindialog.py" line="1188" />
-        <location filename="../qgiscloudplugindialog.py" line="1174" />
-        <source>Error</source>
-        <translation>Feil</translation>
+        <location filename="../qgiscloudplugindialog.py" line="1119" />
+        <source>Check before publishing</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1188" />
-        <source>The following layer names do contain non allowed characters like ', . : ;' : {}. Please rename the layers and save the project before publishing.</source>
-        <translation>Følgende lagnavn inneholder ugyldige tegn som ', . : ;': {}. Gi lagene nye navn, og lagre prosjektet før publisering.</translation>
+        <location filename="../qgiscloudplugindialog.py" line="1121" />
+        <source>The map can be published, but some parts may not work as expected. Publish anyway?</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1195" />
-        <source>The following layer and/or group names are not unique in the project:
-
-{}
-
-Please rename the layers and/or the groups and save the project before publishing.</source>
-        <translation>Følgende lag- og/eller gruppenavn er ikke unike i prosjektet:
-
-{}
-
-Gi lagene og/eller gruppene nye navn, og lagre prosjektet før publisering.</translation>
+        <location filename="../qgiscloudplugindialog.py" line="1122" />
+        <source>Publish anyway</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1202" />
-        <source>The following WMS layer names are not unique: {}. Please make sure the names are unique, then publish the project again. The layer WMS short name can be set in the layer properties dialog under 'QGIS Server -&gt; Short name'.</source>
-        <translation>Følgende WMS-lagnavn er ikke unike: {}. Sørg for at navnene er unike, og publiser prosjektet på nytt. Lagets WMS-kortnavn kan angis i lagegenskapene under 'QGIS Server -&gt; Kortnavn'.</translation>
-    </message>
-    <message>
-        <location filename="../qgiscloudplugindialog.py" line="1211" />
-        <source>The layer(s) {layerlist} have user defined CRS. The use of user defined CRS is not supported. Please correct the CRS before publishing!</source>
-        <translation>Laget/lagene {layerlist} har et brukerdefinert KRS, som ikke støttes. Rett KRS før publisering!</translation>
-    </message>
-    <message>
-        <location filename="../qgiscloudplugindialog.py" line="1222" />
-        <source>
-    The CRS of the background layer '{layerName}' is different to the  map CRS. This means that this layer will be reprojected in the published map and the webmap will therefore be slow. To improve this and make the webmap faster, go to
-
-    'Project -&gt; Properties... -&gt; CRS'
-
-    and set the map CRS to {layerCRS}. Continue publishing?</source>
-        <translation>
-KRS for bakgrunnslaget '{layerName}' er forskjellig fra kartets KRS. Det betyr at laget blir reprojisert i det publiserte kartet, og at webkartet derfor blir tregt. For å gjøre webkartet raskere går du til
-
-'Prosjekt -&gt; Egenskaper … -&gt; KRS'
-
-og setter kartets KRS til {layerCRS}. Vil du fortsette publiseringen?</translation>
-    </message>
-    <message>
-        <location filename="../qgiscloudplugindialog.py" line="1234" />
+        <location filename="../qgiscloudplugindialog.py" line="1136" />
+        <location filename="../qgiscloudplugindialog.py" line="1130" />
         <source>Cancelled</source>
         <translation>Avbrutt</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1236" />
+        <location filename="../qgiscloudplugindialog.py" line="1138" />
         <source>Publishing map</source>
         <translation>Publiserer kart</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1255" />
+        <location filename="../qgiscloudplugindialog.py" line="1635" />
+        <location filename="../qgiscloudplugindialog.py" line="1156" />
+        <source>Error</source>
+        <translation>Feil</translation>
+    </message>
+    <message>
+        <location filename="../qgiscloudplugindialog.py" line="1157" />
         <source>
     The name of the QGIS project
 
@@ -779,38 +913,38 @@ Navnet på QGIS-prosjektet
 er ugyldig. Det har filtypen 'qgs.qgz', som ikke er tillatt. Rett prosjektnavnet, og publiser prosjektet på nytt.</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1271" />
+        <location filename="../qgiscloudplugindialog.py" line="1173" />
         <source>Map {} successfully published</source>
         <translation>Kartet {} er publisert</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1276" />
+        <location filename="../qgiscloudplugindialog.py" line="1178" />
         <source>Error uploading project</source>
         <translation>Feil ved opplasting av prosjektet</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1321" />
-        <location filename="../qgiscloudplugindialog.py" line="1276" />
+        <location filename="../qgiscloudplugindialog.py" line="1223" />
+        <location filename="../qgiscloudplugindialog.py" line="1178" />
         <source>An error occured.</source>
         <translation>Det oppstod en feil.</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1282" />
+        <location filename="../qgiscloudplugindialog.py" line="1184" />
         <source>Uploading SVG symbols</source>
         <translation>Laster opp SVG-symboler</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1321" />
+        <location filename="../qgiscloudplugindialog.py" line="1223" />
         <source>Error checking local data sources</source>
         <translation>Feil ved kontroll av lokale datakilder</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1333" />
+        <location filename="../qgiscloudplugindialog.py" line="1235" />
         <source>Local layers found</source>
         <translation>Fant lokale lag</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1334" />
+        <location filename="../qgiscloudplugindialog.py" line="1236" />
         <source>Some layers are using local data. Please upload local layers to your cloud database in the 'Upload Data' tab before publishing.
 
 </source>
@@ -819,19 +953,19 @@ er ugyldig. Det har filtypen 'qgs.qgz', som ikke er tillatt. Rett prosjektnavnet
 </translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1338" />
+        <location filename="../qgiscloudplugindialog.py" line="1240" />
         <source>Unsupported layers found</source>
         <translation>Fant lag som ikke støttes</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1340" />
+        <location filename="../qgiscloudplugindialog.py" line="1242" />
         <source>  -  %s (%s)
 </source>
         <translation>  -  %s (%s)
 </translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1342" />
+        <location filename="../qgiscloudplugindialog.py" line="1244" />
         <source>
 Please remove or replace above layers before publishing your map.
 </source>
@@ -840,52 +974,52 @@ Fjern eller erstatt lagene ovenfor før du publiserer kartet.
 </translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1381" />
+        <location filename="../qgiscloudplugindialog.py" line="1283" />
         <source>Layer error</source>
         <translation>Lagfeil</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1381" />
+        <location filename="../qgiscloudplugindialog.py" line="1283" />
         <source>Error accessing the layer:{}</source>
         <translation>Feil ved tilgang til laget: {}</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1404" />
+        <location filename="../qgiscloudplugindialog.py" line="1306" />
         <source>Unsupported geometry type</source>
         <translation>Geometritypen støttes ikke</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1404" />
+        <location filename="../qgiscloudplugindialog.py" line="1306" />
         <source>Unsupported geometry type '{type}' in layer '{layer}'</source>
         <translation>Geometritypen '{type}' i laget '{layer}' støttes ikke</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1411" />
+        <location filename="../qgiscloudplugindialog.py" line="1313" />
         <source>Note: OGR features will be converted to MULTI-type</source>
         <translation>Merk: OGR-objekter konverteres til MULTI-typen</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1419" />
+        <location filename="../qgiscloudplugindialog.py" line="1321" />
         <source>QGIS Cloud supports only Authority EPSG, IAU_2015 or ESRI reference systems</source>
         <translation>QGIS Cloud støtter bare referansesystemer fra myndighetene EPSG, IAU_2015 eller ESRI</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1464" />
+        <location filename="../qgiscloudplugindialog.py" line="1366" />
         <source>Updated local data sources</source>
         <translation>Lokale datakilder oppdatert</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1500" />
+        <location filename="../qgiscloudplugindialog.py" line="1402" />
         <source>Unknown type</source>
         <translation>Ukjent type</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1565" />
+        <location filename="../qgiscloudplugindialog.py" line="1467" />
         <source>Table name too long</source>
         <translation>Tabellnavnet er for langt</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1566" />
+        <location filename="../qgiscloudplugindialog.py" line="1468" />
         <source>The name of table
 
 {table_name}
@@ -904,73 +1038,73 @@ Skal tabellnavnet forkortes automatisk?
 </translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1619" />
+        <location filename="../qgiscloudplugindialog.py" line="1521" />
         <source>No database available</source>
         <translation>Ingen database tilgjengelig</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1619" />
+        <location filename="../qgiscloudplugindialog.py" line="1521" />
         <source>Please create a database in the 'Account' tab.</source>
         <translation>Opprett en database i fanen 'Konto'.</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1624" />
+        <location filename="../qgiscloudplugindialog.py" line="1526" />
         <source>No database selected</source>
         <translation>Ingen database valgt</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1624" />
+        <location filename="../qgiscloudplugindialog.py" line="1526" />
         <source>Please select a database to upload data.</source>
         <translation>Velg en database som dataene skal lastes opp til.</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1634" />
+        <location filename="../qgiscloudplugindialog.py" line="1536" />
         <source>Network Error</source>
         <translation>Nettverksfeil</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1635" />
+        <location filename="../qgiscloudplugindialog.py" line="1537" />
         <source>Could not connect to database server ({0}) on port {1}. Please contact your system administrator or internet provider to open port {1} in the firewall</source>
         <translation>Kunne ikke koble til databasetjeneren ({0}) på port {1}. Be systemadministratoren eller Internett-leverandøren om å åpne port {1} i brannmuren.</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1641" />
+        <location filename="../qgiscloudplugindialog.py" line="1543" />
         <source>Uploading data...</source>
         <translation>Laster opp data...</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1668" />
+        <location filename="../qgiscloudplugindialog.py" line="1570" />
         <source>Upload errors occurred</source>
         <translation>Det oppstod feil under opplastingen</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1668" />
+        <location filename="../qgiscloudplugindialog.py" line="1570" />
         <source>Upload errors occurred. Not all data could be uploaded.</source>
         <translation>Det oppstod feil under opplastingen. Ikke alle data kunne lastes opp.</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1691" />
+        <location filename="../qgiscloudplugindialog.py" line="1593" />
         <source>Upload complete. The local layers in the project were replaced with the layers uploaded to the qgiscloud database.</source>
         <translation>Opplastingen er fullført. De lokale lagene i prosjektet er erstattet med lagene som ble lastet opp til QGIS Cloud-databasen.</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1696" />
+        <location filename="../qgiscloudplugindialog.py" line="1598" />
         <source>Choose were to save the modified project:</source>
         <translation>Velg hvor det endrede prosjektet skal lagres:</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1705" />
+        <location filename="../qgiscloudplugindialog.py" line="1607" />
         <source>QGIS Project Files</source>
         <translation>QGIS-prosjektfiler</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1732" />
+        <location filename="../qgiscloudplugindialog.py" line="1634" />
         <source>QGIS Cloud Error</source>
         <translation>QGIS Cloud-feil</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1836" />
-        <location filename="../qgiscloudplugindialog.py" line="1831" />
+        <location filename="../qgiscloudplugindialog.py" line="1738" />
+        <location filename="../qgiscloudplugindialog.py" line="1733" />
         <source>Used DB Storage: </source>
         <translation>Brukt DB-lagring: </translation>
     </message>
@@ -978,6 +1112,52 @@ Skal tabellnavnet forkortes automatisk?
         <location filename="../db_connection_cfg.py" line="139" />
         <source>host: %s port: %s database: %s username: %s password: %s</source>
         <translation>vert: %s port: %s database: %s brukernavn: %s passord: %s</translation>
+    </message>
+    <message>
+        <source>The project has an unknown CRS. Please set a valid map CRS in Project-&gt;Properties...-&gt;CRS before publishing!</source>
+        <translation type="vanished">Prosjektet har et ukjent KRS. Angi et gyldig KRS for kartet under Prosjekt -&gt; Egenskaper … -&gt; KRS før publisering!</translation>
+    </message>
+    <message>
+        <source>The project has a user defined CRS. The use of user defined CRS is not supported. Please correct the project CRS before publishing!</source>
+        <translation type="vanished">Prosjektet har et brukerdefinert KRS, som ikke støttes. Rett prosjektets KRS før publisering!</translation>
+    </message>
+    <message>
+        <source>The following layer names do contain non allowed characters like ', . : ;' : {}. Please rename the layers and save the project before publishing.</source>
+        <translation type="vanished">Følgende lagnavn inneholder ugyldige tegn som ', . : ;': {}. Gi lagene nye navn, og lagre prosjektet før publisering.</translation>
+    </message>
+    <message>
+        <source>The following layer and/or group names are not unique in the project:
+
+{}
+
+Please rename the layers and/or the groups and save the project before publishing.</source>
+        <translation type="vanished">Følgende lag- og/eller gruppenavn er ikke unike i prosjektet:
+
+{}
+
+Gi lagene og/eller gruppene nye navn, og lagre prosjektet før publisering.</translation>
+    </message>
+    <message>
+        <source>The following WMS layer names are not unique: {}. Please make sure the names are unique, then publish the project again. The layer WMS short name can be set in the layer properties dialog under 'QGIS Server -&gt; Short name'.</source>
+        <translation type="vanished">Følgende WMS-lagnavn er ikke unike: {}. Sørg for at navnene er unike, og publiser prosjektet på nytt. Lagets WMS-kortnavn kan angis i lagegenskapene under 'QGIS Server -&gt; Kortnavn'.</translation>
+    </message>
+    <message>
+        <source>The layer(s) {layerlist} have user defined CRS. The use of user defined CRS is not supported. Please correct the CRS before publishing!</source>
+        <translation type="vanished">Laget/lagene {layerlist} har et brukerdefinert KRS, som ikke støttes. Rett KRS før publisering!</translation>
+    </message>
+    <message>
+        <source>
+    The CRS of the background layer '{layerName}' is different to the  map CRS. This means that this layer will be reprojected in the published map and the webmap will therefore be slow. To improve this and make the webmap faster, go to
+
+    'Project -&gt; Properties... -&gt; CRS'
+
+    and set the map CRS to {layerCRS}. Continue publishing?</source>
+        <translation type="vanished">
+KRS for bakgrunnslaget '{layerName}' er forskjellig fra kartets KRS. Det betyr at laget blir reprojisert i det publiserte kartet, og at webkartet derfor blir tregt. For å gjøre webkartet raskere går du til
+
+'Prosjekt -&gt; Egenskaper … -&gt; KRS'
+
+og setter kartets KRS til {layerCRS}. Vil du fortsette publiseringen?</translation>
     </message>
 </context><context>
     <name>RasterUpload</name>

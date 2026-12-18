@@ -28,6 +28,7 @@ LRELEASE ?= /usr/lib/qt6/bin/lrelease
 
 # Python modules used by the plugin at runtime
 SOURCES = qgiscloudplugin.py \
+          project_validator.py \
           qgiscloudplugindialog.py \
           background_layers_menu.py \
           data_upload.py \

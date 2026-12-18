@@ -216,6 +216,173 @@ Verificați următoarele:&lt;br&gt;&lt;br&gt;
         <translation>Utilizatorul %s a fost șters.</translation>
     </message>
 </context><context>
+    <name>ProjectValidator</name>
+    <message>
+        <location filename="../project_validator.py" line="53" />
+        <source>group</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="53" />
+        <source>layer</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="54" />
+        <source>in group '{}'</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="54" />
+        <source>at the top level</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="66" />
+        <source>The project has no valid CRS.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="67" />
+        <source>Set a CRS in Project &gt; Properties &gt; CRS.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="69" />
+        <source>The project uses a user-defined CRS, which is not supported.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="70" />
+        <source>Choose a standard CRS in Project &gt; Properties &gt; CRS.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="73" />
+        <source>These layers use a user-defined CRS, which is not supported:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="74" />
+        <source>Set a standard CRS in the layer properties.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="86" />
+        <source>Some layers or groups have no name. The web map cannot be created:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="87" />
+        <source>Give every layer and group a name in the Layers panel.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="91" />
+        <source>These layer names contain characters that are not allowed ( , . ; : + / ' ):</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="92" />
+        <source>Rename the layers, or set a short name in Layer properties &gt; QGIS Server.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="96" />
+        <source>These layer and/or group names are used more than once:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="97" />
+        <source>Give every layer and group a unique name.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="101" />
+        <source>These WMS layer names (short names) are not unique:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="103" />
+        <source>Make the short names unique in Layer properties &gt; QGIS Server &gt; Short name.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="107" />
+        <source>A layer or group has the same name as the map ('{}'). The web map cannot be created.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="108" />
+        <source>Rename the layer/group, or save the project under a different file name (the map name is the file name).</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="136" />
+        <source>Check the names and short names of layers and groups.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="141" />
+        <source>Rename the layer/group, or change the project short name/title in Project &gt; Properties &gt; QGIS Server.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="144" />
+        <source>Set the encoding in Layer properties &gt; Source &gt; Data source encoding.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="146" />
+        <source>Check the settings in Project &gt; Properties &gt; QGIS Server.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="155" />
+        <source>'Use layer ids as names' is enabled, which is not properly supported by the web map.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="156" />
+        <source>Disable it in Project &gt; Properties &gt; QGIS Server &gt; WMS.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="164" />
+        <source>These print layouts have no map item and will not be available for printing in the web map:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="165" />
+        <source>Add a map item to the layout, or delete layouts you do not need.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="176" />
+        <source>The background layer '{}' has a different CRS than the map, so the web map will be slow.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="177" />
+        <source>Set the map CRS to {} in Project &gt; Properties &gt; CRS.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="195" />
+        <source>Must be fixed before publishing</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="196" />
+        <source>Warnings</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="210" />
+        <source> and {} more</source>
+        <translation type="unfinished" />
+    </message>
+</context><context>
     <name>QgisCloudPlugin</name>
     <message>
         <location filename="../qgiscloudplugin.py" line="74" />
@@ -224,7 +391,7 @@ Verificați următoarele:&lt;br&gt;&lt;br&gt;
     </message>
     <message>
         <location filename="../qgiscloudplugin.ui" line="0" />
-        <location filename="../qgiscloudplugindialog.py" line="540" />
+        <location filename="../qgiscloudplugindialog.py" line="541" />
         <source>Upload Data</source>
         <translation>Încărcare date</translation>
     </message>
@@ -452,142 +619,142 @@ p, li { white-space: pre-wrap; }
 </context><context>
     <name>QgisCloudPluginDialog</name>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="215" />
+        <location filename="../qgiscloudplugindialog.py" line="216" />
         <source>Privacy Policy</source>
         <translation>Politica de confidențialitate</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="306" />
+        <location filename="../qgiscloudplugindialog.py" line="307" />
         <source>You can open the &lt;a href='{}'&gt; online documentation&lt;/a&gt; here.</source>
         <translation>Puteți deschide &lt;a href='{}'&gt;documentația online&lt;/a&gt; aici.</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1272" />
-        <location filename="../qgiscloudplugindialog.py" line="670" />
-        <location filename="../qgiscloudplugindialog.py" line="663" />
-        <location filename="../qgiscloudplugindialog.py" line="355" />
+        <location filename="../qgiscloudplugindialog.py" line="1174" />
+        <location filename="../qgiscloudplugindialog.py" line="671" />
+        <location filename="../qgiscloudplugindialog.py" line="664" />
+        <location filename="../qgiscloudplugindialog.py" line="356" />
         <source>QGIS Cloud</source>
         <translation>QGIS Cloud</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="356" />
+        <location filename="../qgiscloudplugindialog.py" line="357" />
         <source>The map name has been changed to '{name}' to conform to allowed characters ({allowed_chars}).</source>
         <translation>Numele hărții a fost schimbat în '{name}' pentru a respecta caracterele permise ({allowed_chars}).</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="427" />
+        <location filename="../qgiscloudplugindialog.py" line="428" />
         <source>Welcome to QGIS Cloud</source>
         <translation>Bine ați venit la QGIS Cloud</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="441" />
+        <location filename="../qgiscloudplugindialog.py" line="442" />
         <source>Publish, manage and share your QGIS projects online.</source>
         <translation>Publicați, gestionați și partajați online proiectele QGIS.</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="466" />
+        <location filename="../qgiscloudplugindialog.py" line="467" />
         <source>Sign up</source>
         <translation>Înregistrare</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="616" />
+        <location filename="../qgiscloudplugindialog.py" line="617" />
         <source>Accept new Privacy Policy</source>
         <translation>Acceptați noua politică de confidențialitate</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="617" />
+        <location filename="../qgiscloudplugindialog.py" line="618" />
         <source>Due to the GDPR qgiscloud.com has a new &lt;a href='http://qgiscloud.com/en/pages/privacy'&gt; Privacy Policy &lt;/a&gt;.
                                 To continue using qgiscloud.com, you must accept the new policy. </source>
         <translation>Din cauza GDPR, qgiscloud.com are o nouă &lt;a href='http://qgiscloud.com/en/pages/privacy'&gt;politică de confidențialitate&lt;/a&gt;. Pentru a continua să folosiți qgiscloud.com, trebuie să acceptați noua politică. </translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="638" />
+        <location filename="../qgiscloudplugindialog.py" line="639" />
         <source>New Version</source>
         <translation>Versiune nouă</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="638" />
+        <location filename="../qgiscloudplugindialog.py" line="639" />
         <source>New plugin release {version} is available! Please upgrade the QGIS Cloud plugin.</source>
         <translation>Este disponibilă versiunea nouă {version} a pluginului! Actualizați pluginul QGIS Cloud.</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="645" />
+        <location filename="../qgiscloudplugindialog.py" line="646" />
         <source>Logged in as {0} ({1})</source>
         <translation>Autentificat ca {0} ({1})</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="657" />
-        <location filename="../qgiscloudplugindialog.py" line="650" />
+        <location filename="../qgiscloudplugindialog.py" line="658" />
+        <location filename="../qgiscloudplugindialog.py" line="651" />
         <source>Logged in as {0} ({1})
 Paid until: {2}</source>
         <translation>Autentificat ca {0} ({1})
 Plătit până la: {2}</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="664" />
+        <location filename="../qgiscloudplugindialog.py" line="665" />
         <source>Logged in as {0}</source>
         <translation>Autentificat ca {0}</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="670" />
+        <location filename="../qgiscloudplugindialog.py" line="671" />
         <source>Unsupported versions detected. Please check your versions first!</source>
         <translation>Au fost detectate versiuni neacceptate. Verificați mai întâi versiunile!</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="679" />
+        <location filename="../qgiscloudplugindialog.py" line="680" />
         <source>Account Disabled</source>
         <translation>Cont dezactivat</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="680" />
+        <location filename="../qgiscloudplugindialog.py" line="681" />
         <source>Account {username} is disabled! Please contact support@qgiscloud.com</source>
         <translation>Contul {username} este dezactivat! Contactați support@qgiscloud.com</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="701" />
-        <location filename="../qgiscloudplugindialog.py" line="696" />
-        <location filename="../qgiscloudplugindialog.py" line="684" />
+        <location filename="../qgiscloudplugindialog.py" line="702" />
+        <location filename="../qgiscloudplugindialog.py" line="697" />
+        <location filename="../qgiscloudplugindialog.py" line="685" />
         <source>Login failed</source>
         <translation>Autentificarea a eșuat</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="685" />
+        <location filename="../qgiscloudplugindialog.py" line="686" />
         <source>Invalid authentication token</source>
         <translation>Token de autentificare nevalid</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="687" />
+        <location filename="../qgiscloudplugindialog.py" line="688" />
         <source>Login for user {username} failed</source>
         <translation>Autentificarea utilizatorului {username} a eșuat</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="691" />
+        <location filename="../qgiscloudplugindialog.py" line="692" />
         <source>Wrong user name or password</source>
         <translation>Nume de utilizator sau parolă greșite</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="697" />
+        <location filename="../qgiscloudplugindialog.py" line="698" />
         <source>Login failed: %s</source>
         <translation>Autentificarea a eșuat: %s</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="709" />
-        <location filename="../qgiscloudplugindialog.py" line="702" />
+        <location filename="../qgiscloudplugindialog.py" line="710" />
+        <location filename="../qgiscloudplugindialog.py" line="703" />
         <source>Could not access {url}. Please check that the URL is written correctly. The error: was '{e}'</source>
         <translation>Nu s-a putut accesa {url}. Verificați dacă URL-ul este scris corect. Eroarea a fost: '{e}'</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="708" />
+        <location filename="../qgiscloudplugindialog.py" line="709" />
         <source>Could not resolve Host Name</source>
         <translation>Numele gazdei nu a putut fi rezolvat</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="719" />
+        <location filename="../qgiscloudplugindialog.py" line="720" />
         <source>No Database</source>
         <translation>Nicio bază de date</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="720" />
+        <location filename="../qgiscloudplugindialog.py" line="721" />
         <source>
 To work with QGIS Cloud you need at least one QGIS Cloud database. Creating a database can take a few minutes, please be patient.
 
@@ -600,171 +767,138 @@ Doriți să creați acum o bază de date nouă?
 </translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1211" />
-        <location filename="../qgiscloudplugindialog.py" line="756" />
+        <location filename="../qgiscloudplugindialog.py" line="757" />
         <source>Warning!</source>
         <translation>Atenție!</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="756" />
+        <location filename="../qgiscloudplugindialog.py" line="757" />
         <source>Number of %s permitted databases exceeded! Please upgrade your account!</source>
         <translation>A fost depășit numărul de baze de date permise (%s)! Treceți la un plan superior!</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1229" />
-        <location filename="../qgiscloudplugindialog.py" line="975" />
-        <location filename="../qgiscloudplugindialog.py" line="795" />
-        <location filename="../qgiscloudplugindialog.py" line="778" />
+        <location filename="../qgiscloudplugindialog.py" line="976" />
+        <location filename="../qgiscloudplugindialog.py" line="796" />
+        <location filename="../qgiscloudplugindialog.py" line="779" />
         <source>Warning</source>
         <translation>Avertisment</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="779" />
+        <location filename="../qgiscloudplugindialog.py" line="780" />
         <source>You have layers from database "{name}" loaded in your project! Do you want to remove them before you delete database "{name}"?</source>
         <translation>În proiect sunt încărcate straturi din baza de date "{name}"! Doriți să le eliminați înainte de a șterge baza de date "{name}"?</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="795" />
+        <location filename="../qgiscloudplugindialog.py" line="796" />
         <source>Deletion of database "{name}" interrupted!</source>
         <translation>Ștergerea bazei de date "{name}" a fost întreruptă!</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="800" />
+        <location filename="../qgiscloudplugindialog.py" line="801" />
         <source>Delete QGIS Cloud database.</source>
         <translation>Ștergeți baza de date QGIS Cloud.</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="802" />
+        <location filename="../qgiscloudplugindialog.py" line="803" />
         <source>Do you want to delete the database "%s"?</source>
         <translation>Doriți să ștergeți baza de date "%s"?</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="896" />
+        <location filename="../qgiscloudplugindialog.py" line="897" />
         <source>No databases</source>
         <translation>Nicio bază de date</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="908" />
+        <location filename="../qgiscloudplugindialog.py" line="909" />
         <source>Select database</source>
         <translation>Selectați baza de date</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1704" />
-        <location filename="../qgiscloudplugindialog.py" line="1687" />
-        <location filename="../qgiscloudplugindialog.py" line="930" />
+        <location filename="../qgiscloudplugindialog.py" line="1606" />
+        <location filename="../qgiscloudplugindialog.py" line="1589" />
+        <location filename="../qgiscloudplugindialog.py" line="931" />
         <source>Save Project</source>
         <translation>Salvare proiect</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="931" />
+        <location filename="../qgiscloudplugindialog.py" line="932" />
         <source>Your actual project has changes. Do you want to save the project?</source>
         <translation>Proiectul curent are modificări. Doriți să-l salvați?</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="951" />
+        <location filename="../qgiscloudplugindialog.py" line="952" />
         <source>Delete QGIS Cloud map.</source>
         <translation>Ștergeți harta QGIS Cloud.</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="953" />
+        <location filename="../qgiscloudplugindialog.py" line="954" />
         <source>Do you want to delete the map "%s"?</source>
         <translation>Doriți să ștergeți harta "%s"?</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="975" />
+        <location filename="../qgiscloudplugindialog.py" line="976" />
         <source>Deletion of map "{name}" interrupted!</source>
         <translation>Ștergerea hărții "{name}" a fost întreruptă!</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1086" />
+        <location filename="../qgiscloudplugindialog.py" line="1087" />
         <source>Project Modified</source>
         <translation>Proiect modificat</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1087" />
+        <location filename="../qgiscloudplugindialog.py" line="1088" />
         <source>The project has been modified.</source>
         <translation>Proiectul a fost modificat.</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1089" />
+        <location filename="../qgiscloudplugindialog.py" line="1090" />
         <source>The project needs to be saved before it can be published. Proceed?</source>
         <translation>Proiectul trebuie salvat înainte de a fi publicat. Continuați?</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1166" />
-        <source>The project has an unknown CRS. Please set a valid map CRS in Project-&gt;Properties...-&gt;CRS before publishing!</source>
-        <translation>Proiectul are un CRS necunoscut. Înainte de publicare, setați un CRS valid pentru hartă în Proiect -&gt; Proprietăți... -&gt; CRS!</translation>
+        <location filename="../qgiscloudplugindialog.py" line="1112" />
+        <source>Project cannot be published yet</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1170" />
-        <source>The project has a user defined CRS. The use of user defined CRS is not supported. Please correct the project CRS before publishing!</source>
-        <translation>Proiectul are un CRS definit de utilizator, care nu este acceptat. Corectați CRS-ul proiectului înainte de publicare!</translation>
+        <location filename="../qgiscloudplugindialog.py" line="1114" />
+        <source>Please fix the problems above, save the project and publish again.</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1733" />
-        <location filename="../qgiscloudplugindialog.py" line="1254" />
-        <location filename="../qgiscloudplugindialog.py" line="1202" />
-        <location filename="../qgiscloudplugindialog.py" line="1195" />
-        <location filename="../qgiscloudplugindialog.py" line="1188" />
-        <location filename="../qgiscloudplugindialog.py" line="1174" />
-        <source>Error</source>
-        <translation>Eroare</translation>
+        <location filename="../qgiscloudplugindialog.py" line="1119" />
+        <source>Check before publishing</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1188" />
-        <source>The following layer names do contain non allowed characters like ', . : ;' : {}. Please rename the layers and save the project before publishing.</source>
-        <translation>Următoarele nume de straturi conțin caractere nepermise, precum ', . : ;': {}. Redenumiți straturile și salvați proiectul înainte de publicare.</translation>
+        <location filename="../qgiscloudplugindialog.py" line="1121" />
+        <source>The map can be published, but some parts may not work as expected. Publish anyway?</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1195" />
-        <source>The following layer and/or group names are not unique in the project:
-
-{}
-
-Please rename the layers and/or the groups and save the project before publishing.</source>
-        <translation>Următoarele nume de straturi și/sau grupuri nu sunt unice în proiect:
-
-{}
-
-Redenumiți straturile și/sau grupurile și salvați proiectul înainte de publicare.</translation>
+        <location filename="../qgiscloudplugindialog.py" line="1122" />
+        <source>Publish anyway</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1202" />
-        <source>The following WMS layer names are not unique: {}. Please make sure the names are unique, then publish the project again. The layer WMS short name can be set in the layer properties dialog under 'QGIS Server -&gt; Short name'.</source>
-        <translation>Următoarele nume WMS ale straturilor nu sunt unice: {}. Asigurați-vă că numele sunt unice, apoi publicați din nou proiectul. Numele prescurtat WMS al stratului se poate seta în proprietățile stratului, la 'QGIS Server -&gt; Nume prescurtat'.</translation>
-    </message>
-    <message>
-        <location filename="../qgiscloudplugindialog.py" line="1211" />
-        <source>The layer(s) {layerlist} have user defined CRS. The use of user defined CRS is not supported. Please correct the CRS before publishing!</source>
-        <translation>Straturile {layerlist} au un CRS definit de utilizator, care nu este acceptat. Corectați CRS-ul înainte de publicare!</translation>
-    </message>
-    <message>
-        <location filename="../qgiscloudplugindialog.py" line="1222" />
-        <source>
-    The CRS of the background layer '{layerName}' is different to the  map CRS. This means that this layer will be reprojected in the published map and the webmap will therefore be slow. To improve this and make the webmap faster, go to
-
-    'Project -&gt; Properties... -&gt; CRS'
-
-    and set the map CRS to {layerCRS}. Continue publishing?</source>
-        <translation>
-CRS-ul stratului de fundal '{layerName}' diferă de CRS-ul hărții. Aceasta înseamnă că stratul va fi reproiectat în harta publicată, iar harta web va fi lentă. Pentru a îmbunătăți acest lucru și a face harta web mai rapidă, mergeți la
-
-'Proiect -&gt; Proprietăți... -&gt; CRS'
-
-și setați CRS-ul hărții la {layerCRS}. Continuați publicarea?</translation>
-    </message>
-    <message>
-        <location filename="../qgiscloudplugindialog.py" line="1234" />
+        <location filename="../qgiscloudplugindialog.py" line="1136" />
+        <location filename="../qgiscloudplugindialog.py" line="1130" />
         <source>Cancelled</source>
         <translation>Anulat</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1236" />
+        <location filename="../qgiscloudplugindialog.py" line="1138" />
         <source>Publishing map</source>
         <translation>Se publică harta</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1255" />
+        <location filename="../qgiscloudplugindialog.py" line="1635" />
+        <location filename="../qgiscloudplugindialog.py" line="1156" />
+        <source>Error</source>
+        <translation>Eroare</translation>
+    </message>
+    <message>
+        <location filename="../qgiscloudplugindialog.py" line="1157" />
         <source>
     The name of the QGIS project
 
@@ -779,38 +913,38 @@ Numele proiectului QGIS
 este nevalid. Are extensia 'qgs.qgz', care nu este permisă. Corectați numele proiectului și publicați-l din nou.</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1271" />
+        <location filename="../qgiscloudplugindialog.py" line="1173" />
         <source>Map {} successfully published</source>
         <translation>Harta {} a fost publicată cu succes</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1276" />
+        <location filename="../qgiscloudplugindialog.py" line="1178" />
         <source>Error uploading project</source>
         <translation>Eroare la încărcarea proiectului</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1321" />
-        <location filename="../qgiscloudplugindialog.py" line="1276" />
+        <location filename="../qgiscloudplugindialog.py" line="1223" />
+        <location filename="../qgiscloudplugindialog.py" line="1178" />
         <source>An error occured.</source>
         <translation>A apărut o eroare.</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1282" />
+        <location filename="../qgiscloudplugindialog.py" line="1184" />
         <source>Uploading SVG symbols</source>
         <translation>Se încarcă simbolurile SVG</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1321" />
+        <location filename="../qgiscloudplugindialog.py" line="1223" />
         <source>Error checking local data sources</source>
         <translation>Eroare la verificarea surselor de date locale</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1333" />
+        <location filename="../qgiscloudplugindialog.py" line="1235" />
         <source>Local layers found</source>
         <translation>Au fost găsite straturi locale</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1334" />
+        <location filename="../qgiscloudplugindialog.py" line="1236" />
         <source>Some layers are using local data. Please upload local layers to your cloud database in the 'Upload Data' tab before publishing.
 
 </source>
@@ -819,19 +953,19 @@ este nevalid. Are extensia 'qgs.qgz', care nu este permisă. Corectați numele p
 </translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1338" />
+        <location filename="../qgiscloudplugindialog.py" line="1240" />
         <source>Unsupported layers found</source>
         <translation>Au fost găsite straturi neacceptate</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1340" />
+        <location filename="../qgiscloudplugindialog.py" line="1242" />
         <source>  -  %s (%s)
 </source>
         <translation>  -  %s (%s)
 </translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1342" />
+        <location filename="../qgiscloudplugindialog.py" line="1244" />
         <source>
 Please remove or replace above layers before publishing your map.
 </source>
@@ -840,52 +974,52 @@ Eliminați sau înlocuiți straturile de mai sus înainte de a publica harta.
 </translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1381" />
+        <location filename="../qgiscloudplugindialog.py" line="1283" />
         <source>Layer error</source>
         <translation>Eroare de strat</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1381" />
+        <location filename="../qgiscloudplugindialog.py" line="1283" />
         <source>Error accessing the layer:{}</source>
         <translation>Eroare la accesarea stratului: {}</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1404" />
+        <location filename="../qgiscloudplugindialog.py" line="1306" />
         <source>Unsupported geometry type</source>
         <translation>Tip de geometrie neacceptat</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1404" />
+        <location filename="../qgiscloudplugindialog.py" line="1306" />
         <source>Unsupported geometry type '{type}' in layer '{layer}'</source>
         <translation>Tipul de geometrie '{type}' din stratul '{layer}' nu este acceptat</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1411" />
+        <location filename="../qgiscloudplugindialog.py" line="1313" />
         <source>Note: OGR features will be converted to MULTI-type</source>
         <translation>Notă: entitățile OGR vor fi convertite în tipul MULTI</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1419" />
+        <location filename="../qgiscloudplugindialog.py" line="1321" />
         <source>QGIS Cloud supports only Authority EPSG, IAU_2015 or ESRI reference systems</source>
         <translation>QGIS Cloud acceptă doar sisteme de referință ale autorităților EPSG, IAU_2015 sau ESRI</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1464" />
+        <location filename="../qgiscloudplugindialog.py" line="1366" />
         <source>Updated local data sources</source>
         <translation>Sursele de date locale au fost actualizate</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1500" />
+        <location filename="../qgiscloudplugindialog.py" line="1402" />
         <source>Unknown type</source>
         <translation>Tip necunoscut</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1565" />
+        <location filename="../qgiscloudplugindialog.py" line="1467" />
         <source>Table name too long</source>
         <translation>Numele tabelului este prea lung</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1566" />
+        <location filename="../qgiscloudplugindialog.py" line="1468" />
         <source>The name of table
 
 {table_name}
@@ -904,73 +1038,73 @@ Doriți scurtarea automată a numelui tabelului?
 </translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1619" />
+        <location filename="../qgiscloudplugindialog.py" line="1521" />
         <source>No database available</source>
         <translation>Nicio bază de date disponibilă</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1619" />
+        <location filename="../qgiscloudplugindialog.py" line="1521" />
         <source>Please create a database in the 'Account' tab.</source>
         <translation>Creați o bază de date în fila 'Cont'.</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1624" />
+        <location filename="../qgiscloudplugindialog.py" line="1526" />
         <source>No database selected</source>
         <translation>Nu a fost selectată nicio bază de date</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1624" />
+        <location filename="../qgiscloudplugindialog.py" line="1526" />
         <source>Please select a database to upload data.</source>
         <translation>Selectați baza de date în care se încarcă datele.</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1634" />
+        <location filename="../qgiscloudplugindialog.py" line="1536" />
         <source>Network Error</source>
         <translation>Eroare de rețea</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1635" />
+        <location filename="../qgiscloudplugindialog.py" line="1537" />
         <source>Could not connect to database server ({0}) on port {1}. Please contact your system administrator or internet provider to open port {1} in the firewall</source>
         <translation>Nu s-a putut realiza conexiunea la serverul de baze de date ({0}) pe portul {1}. Cereți administratorului de sistem sau furnizorului de internet să deschidă portul {1} în firewall.</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1641" />
+        <location filename="../qgiscloudplugindialog.py" line="1543" />
         <source>Uploading data...</source>
         <translation>Se încarcă datele...</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1668" />
+        <location filename="../qgiscloudplugindialog.py" line="1570" />
         <source>Upload errors occurred</source>
         <translation>Au apărut erori la încărcare</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1668" />
+        <location filename="../qgiscloudplugindialog.py" line="1570" />
         <source>Upload errors occurred. Not all data could be uploaded.</source>
         <translation>Au apărut erori la încărcare. Nu toate datele au putut fi încărcate.</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1691" />
+        <location filename="../qgiscloudplugindialog.py" line="1593" />
         <source>Upload complete. The local layers in the project were replaced with the layers uploaded to the qgiscloud database.</source>
         <translation>Încărcare finalizată. Straturile locale din proiect au fost înlocuite cu straturile încărcate în baza de date QGIS Cloud.</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1696" />
+        <location filename="../qgiscloudplugindialog.py" line="1598" />
         <source>Choose were to save the modified project:</source>
         <translation>Alegeți unde se salvează proiectul modificat:</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1705" />
+        <location filename="../qgiscloudplugindialog.py" line="1607" />
         <source>QGIS Project Files</source>
         <translation>Fișiere de proiect QGIS</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1732" />
+        <location filename="../qgiscloudplugindialog.py" line="1634" />
         <source>QGIS Cloud Error</source>
         <translation>Eroare QGIS Cloud</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1836" />
-        <location filename="../qgiscloudplugindialog.py" line="1831" />
+        <location filename="../qgiscloudplugindialog.py" line="1738" />
+        <location filename="../qgiscloudplugindialog.py" line="1733" />
         <source>Used DB Storage: </source>
         <translation>Spațiu BD utilizat: </translation>
     </message>
@@ -978,6 +1112,52 @@ Doriți scurtarea automată a numelui tabelului?
         <location filename="../db_connection_cfg.py" line="139" />
         <source>host: %s port: %s database: %s username: %s password: %s</source>
         <translation>gazdă: %s port: %s bază de date: %s utilizator: %s parolă: %s</translation>
+    </message>
+    <message>
+        <source>The project has an unknown CRS. Please set a valid map CRS in Project-&gt;Properties...-&gt;CRS before publishing!</source>
+        <translation type="vanished">Proiectul are un CRS necunoscut. Înainte de publicare, setați un CRS valid pentru hartă în Proiect -&gt; Proprietăți... -&gt; CRS!</translation>
+    </message>
+    <message>
+        <source>The project has a user defined CRS. The use of user defined CRS is not supported. Please correct the project CRS before publishing!</source>
+        <translation type="vanished">Proiectul are un CRS definit de utilizator, care nu este acceptat. Corectați CRS-ul proiectului înainte de publicare!</translation>
+    </message>
+    <message>
+        <source>The following layer names do contain non allowed characters like ', . : ;' : {}. Please rename the layers and save the project before publishing.</source>
+        <translation type="vanished">Următoarele nume de straturi conțin caractere nepermise, precum ', . : ;': {}. Redenumiți straturile și salvați proiectul înainte de publicare.</translation>
+    </message>
+    <message>
+        <source>The following layer and/or group names are not unique in the project:
+
+{}
+
+Please rename the layers and/or the groups and save the project before publishing.</source>
+        <translation type="vanished">Următoarele nume de straturi și/sau grupuri nu sunt unice în proiect:
+
+{}
+
+Redenumiți straturile și/sau grupurile și salvați proiectul înainte de publicare.</translation>
+    </message>
+    <message>
+        <source>The following WMS layer names are not unique: {}. Please make sure the names are unique, then publish the project again. The layer WMS short name can be set in the layer properties dialog under 'QGIS Server -&gt; Short name'.</source>
+        <translation type="vanished">Următoarele nume WMS ale straturilor nu sunt unice: {}. Asigurați-vă că numele sunt unice, apoi publicați din nou proiectul. Numele prescurtat WMS al stratului se poate seta în proprietățile stratului, la 'QGIS Server -&gt; Nume prescurtat'.</translation>
+    </message>
+    <message>
+        <source>The layer(s) {layerlist} have user defined CRS. The use of user defined CRS is not supported. Please correct the CRS before publishing!</source>
+        <translation type="vanished">Straturile {layerlist} au un CRS definit de utilizator, care nu este acceptat. Corectați CRS-ul înainte de publicare!</translation>
+    </message>
+    <message>
+        <source>
+    The CRS of the background layer '{layerName}' is different to the  map CRS. This means that this layer will be reprojected in the published map and the webmap will therefore be slow. To improve this and make the webmap faster, go to
+
+    'Project -&gt; Properties... -&gt; CRS'
+
+    and set the map CRS to {layerCRS}. Continue publishing?</source>
+        <translation type="vanished">
+CRS-ul stratului de fundal '{layerName}' diferă de CRS-ul hărții. Aceasta înseamnă că stratul va fi reproiectat în harta publicată, iar harta web va fi lentă. Pentru a îmbunătăți acest lucru și a face harta web mai rapidă, mergeți la
+
+'Proiect -&gt; Proprietăți... -&gt; CRS'
+
+și setați CRS-ul hărții la {layerCRS}. Continuați publicarea?</translation>
     </message>
 </context><context>
     <name>RasterUpload</name>
