@@ -220,167 +220,167 @@ Zkontrolujte prosím následující body:&lt;br&gt;&lt;br&gt;
     <message>
         <location filename="../project_validator.py" line="53" />
         <source>group</source>
-        <translation type="unfinished" />
+        <translation>skupina</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="53" />
         <source>layer</source>
-        <translation type="unfinished" />
+        <translation>vrstva</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="54" />
         <source>in group '{}'</source>
-        <translation type="unfinished" />
+        <translation>ve skupině '{}'</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="54" />
         <source>at the top level</source>
-        <translation type="unfinished" />
+        <translation>na nejvyšší úrovni</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="66" />
         <source>The project has no valid CRS.</source>
-        <translation type="unfinished" />
+        <translation>Projekt nemá platný SRS.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="67" />
         <source>Set a CRS in Project &gt; Properties &gt; CRS.</source>
-        <translation type="unfinished" />
+        <translation>Nastavte SRS v nabídce Projekt &gt; Vlastnosti &gt; SRS.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="69" />
         <source>The project uses a user-defined CRS, which is not supported.</source>
-        <translation type="unfinished" />
+        <translation>Projekt používá uživatelsky definovaný SRS, který není podporován.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="70" />
         <source>Choose a standard CRS in Project &gt; Properties &gt; CRS.</source>
-        <translation type="unfinished" />
+        <translation>Zvolte standardní SRS v nabídce Projekt &gt; Vlastnosti &gt; SRS.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="73" />
         <source>These layers use a user-defined CRS, which is not supported:</source>
-        <translation type="unfinished" />
+        <translation>Tyto vrstvy používají uživatelsky definovaný SRS, který není podporován:</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="74" />
         <source>Set a standard CRS in the layer properties.</source>
-        <translation type="unfinished" />
+        <translation>Nastavte standardní SRS ve vlastnostech vrstvy.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="86" />
         <source>Some layers or groups have no name. The web map cannot be created:</source>
-        <translation type="unfinished" />
+        <translation>Některé vrstvy nebo skupiny nemají název. Webovou mapu nelze vytvořit:</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="87" />
         <source>Give every layer and group a name in the Layers panel.</source>
-        <translation type="unfinished" />
+        <translation>Pojmenujte každou vrstvu a skupinu v panelu Vrstvy.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="91" />
         <source>These layer names contain characters that are not allowed ( , . ; : + / ' ):</source>
-        <translation type="unfinished" />
+        <translation>Tyto názvy vrstev obsahují nepovolené znaky ( , . ; : + / ' ):</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="92" />
         <source>Rename the layers, or set a short name in Layer properties &gt; QGIS Server.</source>
-        <translation type="unfinished" />
+        <translation>Přejmenujte vrstvy nebo nastavte krátký název ve Vlastnosti vrstvy &gt; QGIS Server.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="96" />
         <source>These layer and/or group names are used more than once:</source>
-        <translation type="unfinished" />
+        <translation>Tyto názvy vrstev a/nebo skupin jsou použity vícekrát:</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="97" />
         <source>Give every layer and group a unique name.</source>
-        <translation type="unfinished" />
+        <translation>Dejte každé vrstvě a skupině jedinečný název.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="101" />
         <source>These WMS layer names (short names) are not unique:</source>
-        <translation type="unfinished" />
+        <translation>Tyto názvy vrstev WMS (krátké názvy) nejsou jedinečné:</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="103" />
         <source>Make the short names unique in Layer properties &gt; QGIS Server &gt; Short name.</source>
-        <translation type="unfinished" />
+        <translation>Zajistěte jedinečnost krátkých názvů ve Vlastnosti vrstvy &gt; QGIS Server &gt; Krátký název.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="107" />
         <source>A layer or group has the same name as the map ('{}'). The web map cannot be created.</source>
-        <translation type="unfinished" />
+        <translation>Vrstva nebo skupina má stejný název jako mapa ('{}'). Webovou mapu nelze vytvořit.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="108" />
         <source>Rename the layer/group, or save the project under a different file name (the map name is the file name).</source>
-        <translation type="unfinished" />
+        <translation>Přejmenujte vrstvu/skupinu nebo uložte projekt pod jiným názvem souboru (název mapy je název souboru).</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="136" />
         <source>Check the names and short names of layers and groups.</source>
-        <translation type="unfinished" />
+        <translation>Zkontrolujte názvy a krátké názvy vrstev a skupin.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="141" />
         <source>Rename the layer/group, or change the project short name/title in Project &gt; Properties &gt; QGIS Server.</source>
-        <translation type="unfinished" />
+        <translation>Přejmenujte vrstvu/skupinu nebo změňte krátký název/titulek projektu v nabídce Projekt &gt; Vlastnosti &gt; QGIS Server.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="144" />
         <source>Set the encoding in Layer properties &gt; Source &gt; Data source encoding.</source>
-        <translation type="unfinished" />
+        <translation>Nastavte kódování ve Vlastnosti vrstvy &gt; Zdroj &gt; Kódování zdroje dat.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="146" />
         <source>Check the settings in Project &gt; Properties &gt; QGIS Server.</source>
-        <translation type="unfinished" />
+        <translation>Zkontrolujte nastavení v nabídce Projekt &gt; Vlastnosti &gt; QGIS Server.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="155" />
         <source>'Use layer ids as names' is enabled, which is not properly supported by the web map.</source>
-        <translation type="unfinished" />
+        <translation>Je zapnuta volba 'Použít ID vrstev jako názvy', kterou webová mapa správně nepodporuje.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="156" />
         <source>Disable it in Project &gt; Properties &gt; QGIS Server &gt; WMS.</source>
-        <translation type="unfinished" />
+        <translation>Vypněte ji v nabídce Projekt &gt; Vlastnosti &gt; QGIS Server &gt; WMS.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="164" />
         <source>These print layouts have no map item and will not be available for printing in the web map:</source>
-        <translation type="unfinished" />
+        <translation>Tato tisková rozvržení neobsahují mapový prvek a ve webové mapě nebudou k dispozici pro tisk:</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="165" />
         <source>Add a map item to the layout, or delete layouts you do not need.</source>
-        <translation type="unfinished" />
+        <translation>Přidejte do rozvržení mapový prvek nebo odstraňte rozvržení, která nepotřebujete.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="176" />
         <source>The background layer '{}' has a different CRS than the map, so the web map will be slow.</source>
-        <translation type="unfinished" />
+        <translation>Podkladová vrstva '{}' má jiný SRS než mapa, takže webová mapa bude pomalá.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="177" />
         <source>Set the map CRS to {} in Project &gt; Properties &gt; CRS.</source>
-        <translation type="unfinished" />
+        <translation>Nastavte SRS mapy na {} v nabídce Projekt &gt; Vlastnosti &gt; SRS.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="195" />
         <source>Must be fixed before publishing</source>
-        <translation type="unfinished" />
+        <translation>Nutno opravit před publikováním</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="196" />
         <source>Warnings</source>
-        <translation type="unfinished" />
+        <translation>Upozornění</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="210" />
         <source> and {} more</source>
-        <translation type="unfinished" />
+        <translation> a {} dalších</translation>
     </message>
 </context><context>
     <name>QgisCloudPlugin</name>
@@ -858,27 +858,27 @@ Chcete nyní vytvořit novou databázi?
     <message>
         <location filename="../qgiscloudplugindialog.py" line="1112" />
         <source>Project cannot be published yet</source>
-        <translation type="unfinished" />
+        <translation>Projekt zatím nelze publikovat</translation>
     </message>
     <message>
         <location filename="../qgiscloudplugindialog.py" line="1114" />
         <source>Please fix the problems above, save the project and publish again.</source>
-        <translation type="unfinished" />
+        <translation>Opravte výše uvedené problémy, uložte projekt a publikujte znovu.</translation>
     </message>
     <message>
         <location filename="../qgiscloudplugindialog.py" line="1119" />
         <source>Check before publishing</source>
-        <translation type="unfinished" />
+        <translation>Kontrola před publikováním</translation>
     </message>
     <message>
         <location filename="../qgiscloudplugindialog.py" line="1121" />
         <source>The map can be published, but some parts may not work as expected. Publish anyway?</source>
-        <translation type="unfinished" />
+        <translation>Mapu lze publikovat, ale některé části nemusí fungovat podle očekávání. Přesto publikovat?</translation>
     </message>
     <message>
         <location filename="../qgiscloudplugindialog.py" line="1122" />
         <source>Publish anyway</source>
-        <translation type="unfinished" />
+        <translation>Přesto publikovat</translation>
     </message>
     <message>
         <location filename="../qgiscloudplugindialog.py" line="1136" />

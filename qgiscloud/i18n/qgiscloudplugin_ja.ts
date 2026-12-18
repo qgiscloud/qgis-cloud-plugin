@@ -220,167 +220,167 @@ Please check the following points:&lt;br&gt;&lt;br&gt;
     <message>
         <location filename="../project_validator.py" line="53" />
         <source>group</source>
-        <translation type="unfinished" />
+        <translation>グループ</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="53" />
         <source>layer</source>
-        <translation type="unfinished" />
+        <translation>レイヤ</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="54" />
         <source>in group '{}'</source>
-        <translation type="unfinished" />
+        <translation>（グループ '{}' 内）</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="54" />
         <source>at the top level</source>
-        <translation type="unfinished" />
+        <translation>（最上位）</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="66" />
         <source>The project has no valid CRS.</source>
-        <translation type="unfinished" />
+        <translation>プロジェクトに有効な座標参照系がありません。</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="67" />
         <source>Set a CRS in Project &gt; Properties &gt; CRS.</source>
-        <translation type="unfinished" />
+        <translation>プロジェクト &gt; プロパティ &gt; 座標参照系（CRS） で座標参照系を設定してください。</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="69" />
         <source>The project uses a user-defined CRS, which is not supported.</source>
-        <translation type="unfinished" />
+        <translation>プロジェクトでユーザー定義の座標参照系が使われていますが、これはサポートされていません。</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="70" />
         <source>Choose a standard CRS in Project &gt; Properties &gt; CRS.</source>
-        <translation type="unfinished" />
+        <translation>プロジェクト &gt; プロパティ &gt; 座標参照系（CRS） で標準の座標参照系を選択してください。</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="73" />
         <source>These layers use a user-defined CRS, which is not supported:</source>
-        <translation type="unfinished" />
+        <translation>次のレイヤでユーザー定義の座標参照系が使われていますが、これはサポートされていません:</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="74" />
         <source>Set a standard CRS in the layer properties.</source>
-        <translation type="unfinished" />
+        <translation>レイヤのプロパティで標準の座標参照系を設定してください。</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="86" />
         <source>Some layers or groups have no name. The web map cannot be created:</source>
-        <translation type="unfinished" />
+        <translation>名前のないレイヤまたはグループがあります。Webマップを作成できません:</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="87" />
         <source>Give every layer and group a name in the Layers panel.</source>
-        <translation type="unfinished" />
+        <translation>レイヤパネルで、すべてのレイヤとグループに名前を付けてください。</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="91" />
         <source>These layer names contain characters that are not allowed ( , . ; : + / ' ):</source>
-        <translation type="unfinished" />
+        <translation>次のレイヤ名に使用できない文字（ , . ; : + / ' ）が含まれています:</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="92" />
         <source>Rename the layers, or set a short name in Layer properties &gt; QGIS Server.</source>
-        <translation type="unfinished" />
+        <translation>レイヤの名前を変更するか、レイヤのプロパティ &gt; QGIS Server で短い名前を設定してください。</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="96" />
         <source>These layer and/or group names are used more than once:</source>
-        <translation type="unfinished" />
+        <translation>次のレイヤ名またはグループ名が複数回使われています:</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="97" />
         <source>Give every layer and group a unique name.</source>
-        <translation type="unfinished" />
+        <translation>すべてのレイヤとグループに一意の名前を付けてください。</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="101" />
         <source>These WMS layer names (short names) are not unique:</source>
-        <translation type="unfinished" />
+        <translation>次のWMSレイヤ名（短い名前）が一意ではありません:</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="103" />
         <source>Make the short names unique in Layer properties &gt; QGIS Server &gt; Short name.</source>
-        <translation type="unfinished" />
+        <translation>レイヤのプロパティ &gt; QGIS Server &gt; 短い名前 で、短い名前を一意にしてください。</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="107" />
         <source>A layer or group has the same name as the map ('{}'). The web map cannot be created.</source>
-        <translation type="unfinished" />
+        <translation>マップと同じ名前（'{}'）のレイヤまたはグループがあります。Webマップを作成できません。</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="108" />
         <source>Rename the layer/group, or save the project under a different file name (the map name is the file name).</source>
-        <translation type="unfinished" />
+        <translation>レイヤ／グループの名前を変更するか、プロジェクトを別のファイル名で保存してください（マップ名はファイル名です）。</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="136" />
         <source>Check the names and short names of layers and groups.</source>
-        <translation type="unfinished" />
+        <translation>レイヤとグループの名前および短い名前を確認してください。</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="141" />
         <source>Rename the layer/group, or change the project short name/title in Project &gt; Properties &gt; QGIS Server.</source>
-        <translation type="unfinished" />
+        <translation>レイヤ／グループの名前を変更するか、プロジェクト &gt; プロパティ &gt; QGIS Server でプロジェクトの短い名前／タイトルを変更してください。</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="144" />
         <source>Set the encoding in Layer properties &gt; Source &gt; Data source encoding.</source>
-        <translation type="unfinished" />
+        <translation>レイヤのプロパティ &gt; ソース &gt; データソースのエンコーディング でエンコーディングを設定してください。</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="146" />
         <source>Check the settings in Project &gt; Properties &gt; QGIS Server.</source>
-        <translation type="unfinished" />
+        <translation>プロジェクト &gt; プロパティ &gt; QGIS Server の設定を確認してください。</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="155" />
         <source>'Use layer ids as names' is enabled, which is not properly supported by the web map.</source>
-        <translation type="unfinished" />
+        <translation>「レイヤIDを名前として使用」が有効になっていますが、Webマップでは正しくサポートされていません。</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="156" />
         <source>Disable it in Project &gt; Properties &gt; QGIS Server &gt; WMS.</source>
-        <translation type="unfinished" />
+        <translation>プロジェクト &gt; プロパティ &gt; QGIS Server &gt; WMS で無効にしてください。</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="164" />
         <source>These print layouts have no map item and will not be available for printing in the web map:</source>
-        <translation type="unfinished" />
+        <translation>次の印刷レイアウトにはマップアイテムがないため、Webマップで印刷に使用できません:</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="165" />
         <source>Add a map item to the layout, or delete layouts you do not need.</source>
-        <translation type="unfinished" />
+        <translation>レイアウトにマップアイテムを追加するか、不要なレイアウトを削除してください。</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="176" />
         <source>The background layer '{}' has a different CRS than the map, so the web map will be slow.</source>
-        <translation type="unfinished" />
+        <translation>背景レイヤ '{}' の座標参照系がマップと異なるため、Webマップの表示が遅くなります。</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="177" />
         <source>Set the map CRS to {} in Project &gt; Properties &gt; CRS.</source>
-        <translation type="unfinished" />
+        <translation>プロジェクト &gt; プロパティ &gt; 座標参照系（CRS） で、マップの座標参照系を {} に設定してください。</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="195" />
         <source>Must be fixed before publishing</source>
-        <translation type="unfinished" />
+        <translation>公開前に修正が必要</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="196" />
         <source>Warnings</source>
-        <translation type="unfinished" />
+        <translation>警告</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="210" />
         <source> and {} more</source>
-        <translation type="unfinished" />
+        <translation> ほか {} 件</translation>
     </message>
 </context><context>
     <name>QgisCloudPlugin</name>
@@ -858,27 +858,27 @@ QGIS Cloud を利用するには、QGIS Cloud データベースが少なくと�
     <message>
         <location filename="../qgiscloudplugindialog.py" line="1112" />
         <source>Project cannot be published yet</source>
-        <translation type="unfinished" />
+        <translation>プロジェクトはまだ公開できません</translation>
     </message>
     <message>
         <location filename="../qgiscloudplugindialog.py" line="1114" />
         <source>Please fix the problems above, save the project and publish again.</source>
-        <translation type="unfinished" />
+        <translation>上記の問題を修正し、プロジェクトを保存してから再度公開してください。</translation>
     </message>
     <message>
         <location filename="../qgiscloudplugindialog.py" line="1119" />
         <source>Check before publishing</source>
-        <translation type="unfinished" />
+        <translation>公開前のチェック</translation>
     </message>
     <message>
         <location filename="../qgiscloudplugindialog.py" line="1121" />
         <source>The map can be published, but some parts may not work as expected. Publish anyway?</source>
-        <translation type="unfinished" />
+        <translation>マップは公開できますが、一部が期待どおりに動作しない可能性があります。このまま公開しますか？</translation>
     </message>
     <message>
         <location filename="../qgiscloudplugindialog.py" line="1122" />
         <source>Publish anyway</source>
-        <translation type="unfinished" />
+        <translation>このまま公開</translation>
     </message>
     <message>
         <location filename="../qgiscloudplugindialog.py" line="1136" />
