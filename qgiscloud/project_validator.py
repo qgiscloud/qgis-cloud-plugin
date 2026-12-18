@@ -26,10 +26,6 @@ ILLEGAL_CHARS = set(",.;:+/'")
 ServerError = QgsProjectServerValidator.ValidationError
 
 
-def tr(text):
-    return QCoreApplication.translate("ProjectValidator", text)
-
-
 @dataclass
 class Issue:
     level: str
@@ -54,8 +50,8 @@ def walk_tree(node, path=""):
 
 
 def describe_unnamed(node, path):
-    kind = tr("group") if QgsLayerTree.isGroup(node) else tr("layer")
-    where = tr("in group '{}'").format(path) if path else tr("at the top level")
+    kind = QCoreApplication.translate("ProjectValidator", "group") if QgsLayerTree.isGroup(node) else QCoreApplication.translate("ProjectValidator", "layer")
+    where = QCoreApplication.translate("ProjectValidator", "in group '{}'").format(path) if path else QCoreApplication.translate("ProjectValidator", "at the top level")
     return f"{kind} {where}"
 
 
@@ -67,15 +63,15 @@ def check_crs(project, layers):
     issues = []
     authid = project.crs().authid()
     if not authid:
-        issues.append(Issue(ERROR, tr("The project has no valid CRS."),
-                            hint=tr("Set a CRS in Project > Properties > CRS.")))
+        issues.append(Issue(ERROR, QCoreApplication.translate("ProjectValidator", "The project has no valid CRS."),
+                            hint=QCoreApplication.translate("ProjectValidator", "Set a CRS in Project > Properties > CRS.")))
     elif authid.startswith("USER"):
-        issues.append(Issue(ERROR, tr("The project uses a user-defined CRS, which is not supported."),
-                            hint=tr("Choose a standard CRS in Project > Properties > CRS.")))
+        issues.append(Issue(ERROR, QCoreApplication.translate("ProjectValidator", "The project uses a user-defined CRS, which is not supported."),
+                            hint=QCoreApplication.translate("ProjectValidator", "Choose a standard CRS in Project > Properties > CRS.")))
     user_crs = [layer.name() for layer in layers if layer.crs().authid().startswith("USER")]
     if user_crs:
-        issues.append(Issue(ERROR, tr("These layers use a user-defined CRS, which is not supported:"),
-                            user_crs, tr("Set a standard CRS in the layer properties.")))
+        issues.append(Issue(ERROR, QCoreApplication.translate("ProjectValidator", "These layers use a user-defined CRS, which is not supported:"),
+                            user_crs, QCoreApplication.translate("ProjectValidator", "Set a standard CRS in the layer properties.")))
     return issues
 
 
@@ -87,29 +83,29 @@ def check_names(project, layers, map_name):
 
     unnamed = [describe_unnamed(node, path) for node, path in tree if not node.name().strip()]
     if unnamed:
-        issues.append(Issue(ERROR, tr("Some layers or groups have no name. The web map cannot be created:"),
-                            unnamed, tr("Give every layer and group a name in the Layers panel.")))
+        issues.append(Issue(ERROR, QCoreApplication.translate("ProjectValidator", "Some layers or groups have no name. The web map cannot be created:"),
+                            unnamed, QCoreApplication.translate("ProjectValidator", "Give every layer and group a name in the Layers panel.")))
 
     illegal = [name for name in layer_names if ILLEGAL_CHARS & set(name)]
     if illegal:
-        issues.append(Issue(ERROR, tr("These layer names contain characters that are not allowed ( , . ; : + / ' ):"),
-                            illegal, tr("Rename the layers, or set a short name in Layer properties > QGIS Server.")))
+        issues.append(Issue(ERROR, QCoreApplication.translate("ProjectValidator", "These layer names contain characters that are not allowed ( , . ; : + / ' ):"),
+                            illegal, QCoreApplication.translate("ProjectValidator", "Rename the layers, or set a short name in Layer properties > QGIS Server.")))
 
     repeated_in_tree = repeated(tree_names)
     if repeated_in_tree:
-        issues.append(Issue(ERROR, tr("These layer and/or group names are used more than once:"),
-                            repeated_in_tree, tr("Give every layer and group a unique name.")))
+        issues.append(Issue(ERROR, QCoreApplication.translate("ProjectValidator", "These layer and/or group names are used more than once:"),
+                            repeated_in_tree, QCoreApplication.translate("ProjectValidator", "Give every layer and group a unique name.")))
 
     repeated_short_names = set(repeated(layer_names)) - set(repeated_in_tree)
     if repeated_short_names:
-        issues.append(Issue(ERROR, tr("These WMS layer names (short names) are not unique:"),
+        issues.append(Issue(ERROR, QCoreApplication.translate("ProjectValidator", "These WMS layer names (short names) are not unique:"),
                             repeated_short_names,
-                            tr("Make the short names unique in Layer properties > QGIS Server > Short name.")))
+                            QCoreApplication.translate("ProjectValidator", "Make the short names unique in Layer properties > QGIS Server > Short name.")))
 
     if map_name and map_name in tree_names + layer_names:  # empty while the project is unsaved
         issues.append(Issue(ERROR,
-                            tr("A layer or group has the same name as the map ('{}'). The web map cannot be created.").format(map_name),
-                            hint=tr("Rename the layer/group, or save the project under a different file name (the map name is the file name).")))
+                            QCoreApplication.translate("ProjectValidator", "A layer or group has the same name as the map ('{}'). The web map cannot be created.").format(map_name),
+                            hint=QCoreApplication.translate("ProjectValidator", "Rename the layer/group, or save the project under a different file name (the map name is the file name).")))
     return issues
 
 
@@ -137,17 +133,17 @@ def check_server_validator(project, layers, names_already_checked):
         text = QgsProjectServerValidator.displayValidationError(error)
         if error == ServerError.DuplicatedNames:
             if not names_already_checked:
-                issues.append(Issue(WARNING, text, hint=tr("Check the names and short names of layers and groups.")))
+                issues.append(Issue(WARNING, text, hint=QCoreApplication.translate("ProjectValidator", "Check the names and short names of layers and groups.")))
         elif error == ServerError.ProjectRootNameConflict:
             root = root_layer_name(project)
             clashing = [node.name() for node, _ in walk_tree(project.layerTreeRoot()) if node.name() == root]
             issues.append(Issue(ERROR, text, clashing,
-                                tr("Rename the layer/group, or change the project short name/title in Project > Properties > QGIS Server.")))
+                                QCoreApplication.translate("ProjectValidator", "Rename the layer/group, or change the project short name/title in Project > Properties > QGIS Server.")))
         elif error == ServerError.LayerEncoding:
             issues.append(Issue(WARNING, text, layers_without_encoding(layers),
-                                tr("Set the encoding in Layer properties > Source > Data source encoding.")))
+                                QCoreApplication.translate("ProjectValidator", "Set the encoding in Layer properties > Source > Data source encoding.")))
         elif error == ServerError.ProjectShortName:
-            issues.append(Issue(WARNING, text, hint=tr("Check the settings in Project > Properties > QGIS Server.")))
+            issues.append(Issue(WARNING, text, hint=QCoreApplication.translate("ProjectValidator", "Check the settings in Project > Properties > QGIS Server.")))
         # LayerShortName is ignored: spaces and umlauts in names work in QGIS Cloud
     return issues
 
@@ -156,8 +152,8 @@ def check_server_settings(project):
     use_layer_ids, _ = project.readBoolEntry("WMSUseLayerIDs", "/", False)
     if not use_layer_ids:
         return []
-    return [Issue(WARNING, tr("'Use layer ids as names' is enabled, which is not properly supported by the web map."),
-                  hint=tr("Disable it in Project > Properties > QGIS Server > WMS."))]
+    return [Issue(WARNING, QCoreApplication.translate("ProjectValidator", "'Use layer ids as names' is enabled, which is not properly supported by the web map."),
+                  hint=QCoreApplication.translate("ProjectValidator", "Disable it in Project > Properties > QGIS Server > WMS."))]
 
 
 def check_layouts(project):
@@ -165,8 +161,8 @@ def check_layouts(project):
                    if not any(isinstance(item, QgsLayoutItemMap) for item in layout.items())]
     if not without_map:
         return []
-    return [Issue(WARNING, tr("These print layouts have no map item and will not be available for printing in the web map:"),
-                  without_map, tr("Add a map item to the layout, or delete layouts you do not need."))]
+    return [Issue(WARNING, QCoreApplication.translate("ProjectValidator", "These print layouts have no map item and will not be available for printing in the web map:"),
+                  without_map, QCoreApplication.translate("ProjectValidator", "Add a map item to the layout, or delete layouts you do not need."))]
 
 
 def check_background_reprojection(iface, project):
@@ -177,8 +173,8 @@ def check_background_reprojection(iface, project):
     if background.providerType() != "wms" or background.crs() == project.crs():
         return []
     return [Issue(WARNING,
-                  tr("The background layer '{}' has a different CRS than the map, so the web map will be slow.").format(background.name()),
-                  hint=tr("Set the map CRS to {} in Project > Properties > CRS.").format(background.crs().authid()))]
+                  QCoreApplication.translate("ProjectValidator", "The background layer '{}' has a different CRS than the map, so the web map will be slow.").format(background.name()),
+                  hint=QCoreApplication.translate("ProjectValidator", "Set the map CRS to {} in Project > Properties > CRS.").format(background.crs().authid()))]
 
 
 def validate_project(iface, map_name, layers):
@@ -196,8 +192,8 @@ def validate_project(iface, map_name, layers):
 
 def issues_to_html(issues, max_items=15):
     sections = []
-    for level, heading, color in ((ERROR, tr("Must be fixed before publishing"), "#dc3c3d"),
-                                  (WARNING, tr("Warnings"), "#b07800")):
+    for level, heading, color in ((ERROR, QCoreApplication.translate("ProjectValidator", "Must be fixed before publishing"), "#dc3c3d"),
+                                  (WARNING, QCoreApplication.translate("ProjectValidator", "Warnings"), "#b07800")):
         entries = [issue_to_html(issue, max_items) for issue in issues if issue.level == level]
         if entries:
             sections.append(f"<h3 style='color:{color};margin:8px 0 4px'>{heading}</h3>"
@@ -211,6 +207,6 @@ def issue_to_html(issue, max_items):
         items = "<br>" + ", ".join(f"<b>{escape(item)}</b>" for item in issue.items[:max_items])
         hidden = len(issue.items) - max_items
         if hidden > 0:
-            items += tr(" and {} more").format(hidden)
+            items += QCoreApplication.translate("ProjectValidator", " and {} more").format(hidden)
     hint = f"<br><i>{escape(issue.hint)}</i>" if issue.hint else ""
     return f"<li style='margin-bottom:6px'>{escape(issue.title)}{items}{hint}</li>"
