@@ -220,167 +220,167 @@ Kontrollér følgende:&lt;br&gt;&lt;br&gt;
     <message>
         <location filename="../project_validator.py" line="53" />
         <source>group</source>
-        <translation type="unfinished" />
+        <translation>gruppe</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="53" />
         <source>layer</source>
-        <translation type="unfinished" />
+        <translation>lag</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="54" />
         <source>in group '{}'</source>
-        <translation type="unfinished" />
+        <translation>i gruppen '{}'</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="54" />
         <source>at the top level</source>
-        <translation type="unfinished" />
+        <translation>på øverste niveau</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="66" />
         <source>The project has no valid CRS.</source>
-        <translation type="unfinished" />
+        <translation>Projektet har ikke et gyldigt koordinatsystem.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="67" />
         <source>Set a CRS in Project &gt; Properties &gt; CRS.</source>
-        <translation type="unfinished" />
+        <translation>Angiv et koordinatsystem under Projekt &gt; Egenskaber &gt; Koordinatsystem.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="69" />
         <source>The project uses a user-defined CRS, which is not supported.</source>
-        <translation type="unfinished" />
+        <translation>Projektet bruger et brugerdefineret koordinatsystem, som ikke understøttes.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="70" />
         <source>Choose a standard CRS in Project &gt; Properties &gt; CRS.</source>
-        <translation type="unfinished" />
+        <translation>Vælg et standardkoordinatsystem under Projekt &gt; Egenskaber &gt; Koordinatsystem.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="73" />
         <source>These layers use a user-defined CRS, which is not supported:</source>
-        <translation type="unfinished" />
+        <translation>Disse lag bruger et brugerdefineret koordinatsystem, som ikke understøttes:</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="74" />
         <source>Set a standard CRS in the layer properties.</source>
-        <translation type="unfinished" />
+        <translation>Angiv et standardkoordinatsystem i lagets egenskaber.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="86" />
         <source>Some layers or groups have no name. The web map cannot be created:</source>
-        <translation type="unfinished" />
+        <translation>Nogle lag eller grupper har intet navn. Webkortet kan ikke oprettes:</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="87" />
         <source>Give every layer and group a name in the Layers panel.</source>
-        <translation type="unfinished" />
+        <translation>Giv alle lag og grupper et navn i panelet Lag.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="91" />
         <source>These layer names contain characters that are not allowed ( , . ; : + / ' ):</source>
-        <translation type="unfinished" />
+        <translation>Disse lagnavne indeholder tegn, der ikke er tilladt ( , . ; : + / ' ):</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="92" />
         <source>Rename the layers, or set a short name in Layer properties &gt; QGIS Server.</source>
-        <translation type="unfinished" />
+        <translation>Omdøb lagene, eller angiv et kort navn under Lagegenskaber &gt; QGIS Server.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="96" />
         <source>These layer and/or group names are used more than once:</source>
-        <translation type="unfinished" />
+        <translation>Disse lag- og/eller gruppenavne bruges mere end én gang:</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="97" />
         <source>Give every layer and group a unique name.</source>
-        <translation type="unfinished" />
+        <translation>Giv alle lag og grupper et entydigt navn.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="101" />
         <source>These WMS layer names (short names) are not unique:</source>
-        <translation type="unfinished" />
+        <translation>Disse WMS-lagnavne (korte navne) er ikke entydige:</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="103" />
         <source>Make the short names unique in Layer properties &gt; QGIS Server &gt; Short name.</source>
-        <translation type="unfinished" />
+        <translation>Gør de korte navne entydige under Lagegenskaber &gt; QGIS Server &gt; Kort navn.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="107" />
         <source>A layer or group has the same name as the map ('{}'). The web map cannot be created.</source>
-        <translation type="unfinished" />
+        <translation>Et lag eller en gruppe har samme navn som kortet ('{}'). Webkortet kan ikke oprettes.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="108" />
         <source>Rename the layer/group, or save the project under a different file name (the map name is the file name).</source>
-        <translation type="unfinished" />
+        <translation>Omdøb laget/gruppen, eller gem projektet under et andet filnavn (kortnavnet er filnavnet).</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="136" />
         <source>Check the names and short names of layers and groups.</source>
-        <translation type="unfinished" />
+        <translation>Kontrollér navne og korte navne på lag og grupper.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="141" />
         <source>Rename the layer/group, or change the project short name/title in Project &gt; Properties &gt; QGIS Server.</source>
-        <translation type="unfinished" />
+        <translation>Omdøb laget/gruppen, eller skift projektets korte navn/titel under Projekt &gt; Egenskaber &gt; QGIS Server.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="144" />
         <source>Set the encoding in Layer properties &gt; Source &gt; Data source encoding.</source>
-        <translation type="unfinished" />
+        <translation>Angiv kodningen under Lagegenskaber &gt; Kilde &gt; Datakildekodning.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="146" />
         <source>Check the settings in Project &gt; Properties &gt; QGIS Server.</source>
-        <translation type="unfinished" />
+        <translation>Kontrollér indstillingerne under Projekt &gt; Egenskaber &gt; QGIS Server.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="155" />
         <source>'Use layer ids as names' is enabled, which is not properly supported by the web map.</source>
-        <translation type="unfinished" />
+        <translation>'Brug lag-id'er som navne' er slået til, hvilket ikke understøttes korrekt af webkortet.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="156" />
         <source>Disable it in Project &gt; Properties &gt; QGIS Server &gt; WMS.</source>
-        <translation type="unfinished" />
+        <translation>Slå det fra under Projekt &gt; Egenskaber &gt; QGIS Server &gt; WMS.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="164" />
         <source>These print layouts have no map item and will not be available for printing in the web map:</source>
-        <translation type="unfinished" />
+        <translation>Disse printlayouts har intet kortelement og vil ikke kunne udskrives i webkortet:</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="165" />
         <source>Add a map item to the layout, or delete layouts you do not need.</source>
-        <translation type="unfinished" />
+        <translation>Tilføj et kortelement til layoutet, eller slet layouts, du ikke har brug for.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="176" />
         <source>The background layer '{}' has a different CRS than the map, so the web map will be slow.</source>
-        <translation type="unfinished" />
+        <translation>Baggrundslaget '{}' har et andet koordinatsystem end kortet, så webkortet bliver langsomt.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="177" />
         <source>Set the map CRS to {} in Project &gt; Properties &gt; CRS.</source>
-        <translation type="unfinished" />
+        <translation>Sæt kortets koordinatsystem til {} under Projekt &gt; Egenskaber &gt; Koordinatsystem.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="195" />
         <source>Must be fixed before publishing</source>
-        <translation type="unfinished" />
+        <translation>Skal rettes før publicering</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="196" />
         <source>Warnings</source>
-        <translation type="unfinished" />
+        <translation>Advarsler</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="210" />
         <source> and {} more</source>
-        <translation type="unfinished" />
+        <translation> og {} mere</translation>
     </message>
 </context><context>
     <name>QgisCloudPlugin</name>
@@ -858,27 +858,27 @@ Vil du oprette en ny database nu?
     <message>
         <location filename="../qgiscloudplugindialog.py" line="1112" />
         <source>Project cannot be published yet</source>
-        <translation type="unfinished" />
+        <translation>Projektet kan endnu ikke publiceres</translation>
     </message>
     <message>
         <location filename="../qgiscloudplugindialog.py" line="1114" />
         <source>Please fix the problems above, save the project and publish again.</source>
-        <translation type="unfinished" />
+        <translation>Ret problemerne ovenfor, gem projektet, og publicér igen.</translation>
     </message>
     <message>
         <location filename="../qgiscloudplugindialog.py" line="1119" />
         <source>Check before publishing</source>
-        <translation type="unfinished" />
+        <translation>Kontrol før publicering</translation>
     </message>
     <message>
         <location filename="../qgiscloudplugindialog.py" line="1121" />
         <source>The map can be published, but some parts may not work as expected. Publish anyway?</source>
-        <translation type="unfinished" />
+        <translation>Kortet kan publiceres, men nogle dele fungerer måske ikke som forventet. Publicér alligevel?</translation>
     </message>
     <message>
         <location filename="../qgiscloudplugindialog.py" line="1122" />
         <source>Publish anyway</source>
-        <translation type="unfinished" />
+        <translation>Publicér alligevel</translation>
     </message>
     <message>
         <location filename="../qgiscloudplugindialog.py" line="1136" />

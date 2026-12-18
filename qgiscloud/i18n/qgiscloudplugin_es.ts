@@ -220,167 +220,167 @@ Compruebe lo siguiente:&lt;br&gt;&lt;br&gt;
     <message>
         <location filename="../project_validator.py" line="53" />
         <source>group</source>
-        <translation type="unfinished" />
+        <translation>grupo</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="53" />
         <source>layer</source>
-        <translation type="unfinished" />
+        <translation>capa</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="54" />
         <source>in group '{}'</source>
-        <translation type="unfinished" />
+        <translation>en el grupo '{}'</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="54" />
         <source>at the top level</source>
-        <translation type="unfinished" />
+        <translation>en el nivel superior</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="66" />
         <source>The project has no valid CRS.</source>
-        <translation type="unfinished" />
+        <translation>El proyecto no tiene un SRC válido.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="67" />
         <source>Set a CRS in Project &gt; Properties &gt; CRS.</source>
-        <translation type="unfinished" />
+        <translation>Establezca un SRC en Proyecto &gt; Propiedades &gt; SRC.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="69" />
         <source>The project uses a user-defined CRS, which is not supported.</source>
-        <translation type="unfinished" />
+        <translation>El proyecto usa un SRC definido por el usuario, que no es compatible.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="70" />
         <source>Choose a standard CRS in Project &gt; Properties &gt; CRS.</source>
-        <translation type="unfinished" />
+        <translation>Elija un SRC estándar en Proyecto &gt; Propiedades &gt; SRC.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="73" />
         <source>These layers use a user-defined CRS, which is not supported:</source>
-        <translation type="unfinished" />
+        <translation>Estas capas usan un SRC definido por el usuario, que no es compatible:</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="74" />
         <source>Set a standard CRS in the layer properties.</source>
-        <translation type="unfinished" />
+        <translation>Establezca un SRC estándar en las propiedades de la capa.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="86" />
         <source>Some layers or groups have no name. The web map cannot be created:</source>
-        <translation type="unfinished" />
+        <translation>Algunas capas o grupos no tienen nombre. No se puede crear el mapa web:</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="87" />
         <source>Give every layer and group a name in the Layers panel.</source>
-        <translation type="unfinished" />
+        <translation>Ponga nombre a cada capa y grupo en el panel Capas.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="91" />
         <source>These layer names contain characters that are not allowed ( , . ; : + / ' ):</source>
-        <translation type="unfinished" />
+        <translation>Estos nombres de capa contienen caracteres no permitidos ( , . ; : + / ' ):</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="92" />
         <source>Rename the layers, or set a short name in Layer properties &gt; QGIS Server.</source>
-        <translation type="unfinished" />
+        <translation>Cambie el nombre de las capas o establezca un nombre corto en Propiedades de la capa &gt; QGIS Server.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="96" />
         <source>These layer and/or group names are used more than once:</source>
-        <translation type="unfinished" />
+        <translation>Estos nombres de capa o de grupo se usan más de una vez:</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="97" />
         <source>Give every layer and group a unique name.</source>
-        <translation type="unfinished" />
+        <translation>Ponga un nombre único a cada capa y grupo.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="101" />
         <source>These WMS layer names (short names) are not unique:</source>
-        <translation type="unfinished" />
+        <translation>Estos nombres WMS de capa (nombres cortos) no son únicos:</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="103" />
         <source>Make the short names unique in Layer properties &gt; QGIS Server &gt; Short name.</source>
-        <translation type="unfinished" />
+        <translation>Haga que los nombres cortos sean únicos en Propiedades de la capa &gt; QGIS Server &gt; Nombre corto.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="107" />
         <source>A layer or group has the same name as the map ('{}'). The web map cannot be created.</source>
-        <translation type="unfinished" />
+        <translation>Una capa o un grupo tiene el mismo nombre que el mapa ('{}'). No se puede crear el mapa web.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="108" />
         <source>Rename the layer/group, or save the project under a different file name (the map name is the file name).</source>
-        <translation type="unfinished" />
+        <translation>Cambie el nombre de la capa o del grupo, o guarde el proyecto con otro nombre de archivo (el nombre del mapa es el nombre del archivo).</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="136" />
         <source>Check the names and short names of layers and groups.</source>
-        <translation type="unfinished" />
+        <translation>Revise los nombres y los nombres cortos de las capas y los grupos.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="141" />
         <source>Rename the layer/group, or change the project short name/title in Project &gt; Properties &gt; QGIS Server.</source>
-        <translation type="unfinished" />
+        <translation>Cambie el nombre de la capa o del grupo, o cambie el nombre corto o el título del proyecto en Proyecto &gt; Propiedades &gt; QGIS Server.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="144" />
         <source>Set the encoding in Layer properties &gt; Source &gt; Data source encoding.</source>
-        <translation type="unfinished" />
+        <translation>Establezca la codificación en Propiedades de la capa &gt; Fuente &gt; Codificación de la fuente de datos.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="146" />
         <source>Check the settings in Project &gt; Properties &gt; QGIS Server.</source>
-        <translation type="unfinished" />
+        <translation>Revise la configuración en Proyecto &gt; Propiedades &gt; QGIS Server.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="155" />
         <source>'Use layer ids as names' is enabled, which is not properly supported by the web map.</source>
-        <translation type="unfinished" />
+        <translation>La opción 'Usar los ID de capa como nombres' está activada, y el mapa web no la admite correctamente.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="156" />
         <source>Disable it in Project &gt; Properties &gt; QGIS Server &gt; WMS.</source>
-        <translation type="unfinished" />
+        <translation>Desactívela en Proyecto &gt; Propiedades &gt; QGIS Server &gt; WMS.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="164" />
         <source>These print layouts have no map item and will not be available for printing in the web map:</source>
-        <translation type="unfinished" />
+        <translation>Estos diseños de impresión no tienen ningún elemento de mapa y no estarán disponibles para imprimir en el mapa web:</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="165" />
         <source>Add a map item to the layout, or delete layouts you do not need.</source>
-        <translation type="unfinished" />
+        <translation>Añada un elemento de mapa al diseño o elimine los diseños que no necesite.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="176" />
         <source>The background layer '{}' has a different CRS than the map, so the web map will be slow.</source>
-        <translation type="unfinished" />
+        <translation>La capa de fondo '{}' tiene un SRC distinto al del mapa, por lo que el mapa web será lento.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="177" />
         <source>Set the map CRS to {} in Project &gt; Properties &gt; CRS.</source>
-        <translation type="unfinished" />
+        <translation>Establezca el SRC del mapa en {} en Proyecto &gt; Propiedades &gt; SRC.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="195" />
         <source>Must be fixed before publishing</source>
-        <translation type="unfinished" />
+        <translation>Hay que corregir antes de publicar</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="196" />
         <source>Warnings</source>
-        <translation type="unfinished" />
+        <translation>Advertencias</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="210" />
         <source> and {} more</source>
-        <translation type="unfinished" />
+        <translation> y {} más</translation>
     </message>
 </context><context>
     <name>QgisCloudPlugin</name>
@@ -858,27 +858,27 @@ Para trabajar con QGIS Cloud necesita al menos una base de datos de QGIS Cloud. 
     <message>
         <location filename="../qgiscloudplugindialog.py" line="1112" />
         <source>Project cannot be published yet</source>
-        <translation type="unfinished" />
+        <translation>El proyecto todavía no se puede publicar</translation>
     </message>
     <message>
         <location filename="../qgiscloudplugindialog.py" line="1114" />
         <source>Please fix the problems above, save the project and publish again.</source>
-        <translation type="unfinished" />
+        <translation>Corrija los problemas indicados arriba, guarde el proyecto y vuelva a publicarlo.</translation>
     </message>
     <message>
         <location filename="../qgiscloudplugindialog.py" line="1119" />
         <source>Check before publishing</source>
-        <translation type="unfinished" />
+        <translation>Comprobación antes de publicar</translation>
     </message>
     <message>
         <location filename="../qgiscloudplugindialog.py" line="1121" />
         <source>The map can be published, but some parts may not work as expected. Publish anyway?</source>
-        <translation type="unfinished" />
+        <translation>El mapa se puede publicar, pero puede que algunas partes no funcionen como se espera. ¿Publicar de todos modos?</translation>
     </message>
     <message>
         <location filename="../qgiscloudplugindialog.py" line="1122" />
         <source>Publish anyway</source>
-        <translation type="unfinished" />
+        <translation>Publicar de todos modos</translation>
     </message>
     <message>
         <location filename="../qgiscloudplugindialog.py" line="1136" />

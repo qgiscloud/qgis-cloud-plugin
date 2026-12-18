@@ -220,167 +220,167 @@ Verificați următoarele:&lt;br&gt;&lt;br&gt;
     <message>
         <location filename="../project_validator.py" line="53" />
         <source>group</source>
-        <translation type="unfinished" />
+        <translation>grup</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="53" />
         <source>layer</source>
-        <translation type="unfinished" />
+        <translation>strat</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="54" />
         <source>in group '{}'</source>
-        <translation type="unfinished" />
+        <translation>în grupul '{}'</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="54" />
         <source>at the top level</source>
-        <translation type="unfinished" />
+        <translation>la nivelul superior</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="66" />
         <source>The project has no valid CRS.</source>
-        <translation type="unfinished" />
+        <translation>Proiectul nu are un CRS valid.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="67" />
         <source>Set a CRS in Project &gt; Properties &gt; CRS.</source>
-        <translation type="unfinished" />
+        <translation>Setați un CRS în Proiect &gt; Proprietăți &gt; CRS.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="69" />
         <source>The project uses a user-defined CRS, which is not supported.</source>
-        <translation type="unfinished" />
+        <translation>Proiectul folosește un CRS definit de utilizator, care nu este acceptat.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="70" />
         <source>Choose a standard CRS in Project &gt; Properties &gt; CRS.</source>
-        <translation type="unfinished" />
+        <translation>Alegeți un CRS standard în Proiect &gt; Proprietăți &gt; CRS.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="73" />
         <source>These layers use a user-defined CRS, which is not supported:</source>
-        <translation type="unfinished" />
+        <translation>Aceste straturi folosesc un CRS definit de utilizator, care nu este acceptat:</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="74" />
         <source>Set a standard CRS in the layer properties.</source>
-        <translation type="unfinished" />
+        <translation>Setați un CRS standard în proprietățile stratului.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="86" />
         <source>Some layers or groups have no name. The web map cannot be created:</source>
-        <translation type="unfinished" />
+        <translation>Unele straturi sau grupuri nu au nume. Harta web nu poate fi creată:</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="87" />
         <source>Give every layer and group a name in the Layers panel.</source>
-        <translation type="unfinished" />
+        <translation>Dați un nume fiecărui strat și grup în panoul Straturi.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="91" />
         <source>These layer names contain characters that are not allowed ( , . ; : + / ' ):</source>
-        <translation type="unfinished" />
+        <translation>Aceste nume de straturi conțin caractere nepermise ( , . ; : + / ' ):</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="92" />
         <source>Rename the layers, or set a short name in Layer properties &gt; QGIS Server.</source>
-        <translation type="unfinished" />
+        <translation>Redenumiți straturile sau setați un nume scurt în Proprietățile stratului &gt; QGIS Server.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="96" />
         <source>These layer and/or group names are used more than once:</source>
-        <translation type="unfinished" />
+        <translation>Aceste nume de straturi și/sau grupuri sunt folosite de mai multe ori:</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="97" />
         <source>Give every layer and group a unique name.</source>
-        <translation type="unfinished" />
+        <translation>Dați fiecărui strat și grup un nume unic.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="101" />
         <source>These WMS layer names (short names) are not unique:</source>
-        <translation type="unfinished" />
+        <translation>Aceste nume WMS de straturi (nume scurte) nu sunt unice:</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="103" />
         <source>Make the short names unique in Layer properties &gt; QGIS Server &gt; Short name.</source>
-        <translation type="unfinished" />
+        <translation>Faceți numele scurte unice în Proprietățile stratului &gt; QGIS Server &gt; Nume scurt.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="107" />
         <source>A layer or group has the same name as the map ('{}'). The web map cannot be created.</source>
-        <translation type="unfinished" />
+        <translation>Un strat sau un grup are același nume ca harta ('{}'). Harta web nu poate fi creată.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="108" />
         <source>Rename the layer/group, or save the project under a different file name (the map name is the file name).</source>
-        <translation type="unfinished" />
+        <translation>Redenumiți stratul/grupul sau salvați proiectul cu un alt nume de fișier (numele hărții este numele fișierului).</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="136" />
         <source>Check the names and short names of layers and groups.</source>
-        <translation type="unfinished" />
+        <translation>Verificați numele și numele scurte ale straturilor și grupurilor.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="141" />
         <source>Rename the layer/group, or change the project short name/title in Project &gt; Properties &gt; QGIS Server.</source>
-        <translation type="unfinished" />
+        <translation>Redenumiți stratul/grupul sau schimbați numele scurt/titlul proiectului în Proiect &gt; Proprietăți &gt; QGIS Server.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="144" />
         <source>Set the encoding in Layer properties &gt; Source &gt; Data source encoding.</source>
-        <translation type="unfinished" />
+        <translation>Setați codificarea în Proprietățile stratului &gt; Sursă &gt; Codificarea sursei de date.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="146" />
         <source>Check the settings in Project &gt; Properties &gt; QGIS Server.</source>
-        <translation type="unfinished" />
+        <translation>Verificați setările în Proiect &gt; Proprietăți &gt; QGIS Server.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="155" />
         <source>'Use layer ids as names' is enabled, which is not properly supported by the web map.</source>
-        <translation type="unfinished" />
+        <translation>Opțiunea 'Folosește ID-urile straturilor ca nume' este activată, iar harta web nu o acceptă corect.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="156" />
         <source>Disable it in Project &gt; Properties &gt; QGIS Server &gt; WMS.</source>
-        <translation type="unfinished" />
+        <translation>Dezactivați-o în Proiect &gt; Proprietăți &gt; QGIS Server &gt; WMS.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="164" />
         <source>These print layouts have no map item and will not be available for printing in the web map:</source>
-        <translation type="unfinished" />
+        <translation>Aceste machete de imprimare nu au niciun element de hartă și nu vor fi disponibile pentru imprimare în harta web:</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="165" />
         <source>Add a map item to the layout, or delete layouts you do not need.</source>
-        <translation type="unfinished" />
+        <translation>Adăugați un element de hartă în machetă sau ștergeți machetele de care nu aveți nevoie.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="176" />
         <source>The background layer '{}' has a different CRS than the map, so the web map will be slow.</source>
-        <translation type="unfinished" />
+        <translation>Stratul de fundal '{}' are un CRS diferit de cel al hărții, așa că harta web va fi lentă.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="177" />
         <source>Set the map CRS to {} in Project &gt; Properties &gt; CRS.</source>
-        <translation type="unfinished" />
+        <translation>Setați CRS-ul hărții la {} în Proiect &gt; Proprietăți &gt; CRS.</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="195" />
         <source>Must be fixed before publishing</source>
-        <translation type="unfinished" />
+        <translation>De corectat înainte de publicare</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="196" />
         <source>Warnings</source>
-        <translation type="unfinished" />
+        <translation>Avertismente</translation>
     </message>
     <message>
         <location filename="../project_validator.py" line="210" />
         <source> and {} more</source>
-        <translation type="unfinished" />
+        <translation> și încă {}</translation>
     </message>
 </context><context>
     <name>QgisCloudPlugin</name>
@@ -858,27 +858,27 @@ Doriți să creați acum o bază de date nouă?
     <message>
         <location filename="../qgiscloudplugindialog.py" line="1112" />
         <source>Project cannot be published yet</source>
-        <translation type="unfinished" />
+        <translation>Proiectul nu poate fi publicat încă</translation>
     </message>
     <message>
         <location filename="../qgiscloudplugindialog.py" line="1114" />
         <source>Please fix the problems above, save the project and publish again.</source>
-        <translation type="unfinished" />
+        <translation>Corectați problemele de mai sus, salvați proiectul și publicați din nou.</translation>
     </message>
     <message>
         <location filename="../qgiscloudplugindialog.py" line="1119" />
         <source>Check before publishing</source>
-        <translation type="unfinished" />
+        <translation>Verificare înainte de publicare</translation>
     </message>
     <message>
         <location filename="../qgiscloudplugindialog.py" line="1121" />
         <source>The map can be published, but some parts may not work as expected. Publish anyway?</source>
-        <translation type="unfinished" />
+        <translation>Harta poate fi publicată, dar unele părți s-ar putea să nu funcționeze cum vă așteptați. Publicați oricum?</translation>
     </message>
     <message>
         <location filename="../qgiscloudplugindialog.py" line="1122" />
         <source>Publish anyway</source>
-        <translation type="unfinished" />
+        <translation>Publică oricum</translation>
     </message>
     <message>
         <location filename="../qgiscloudplugindialog.py" line="1136" />
