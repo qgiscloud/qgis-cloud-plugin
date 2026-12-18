@@ -41,6 +41,7 @@ from .error_report_dialog import ErrorReportDialog
 from .mapsettingsdialog import MapSettingsDialog
 from .background_layers_menu import BackgroundLayersMenu
 from .ui_relation_size import RelationSizeDialog
+from .project_validator import ERROR, issues_to_html, validate_project
 from urllib.parse import urljoin, urlparse
 from datetime import datetime
 import os.path
@@ -1096,139 +1097,40 @@ Do you want to create a new database now?
                 return False
         return True
 
-    def check_same_layer_names(self, layers):
-        same_layer_names = []
+    def validate_before_publish(self):
+        """Show all problems of the project at once. Returns True if publishing may continue."""
+        # Read layers from the layer tree, not from QgsProject: QGIS sometimes keeps deleted layers there
+        layers = [node.layer() for node in self.iface.layerTreeView().layerTreeModel().rootGroup().findLayers() if node.layer()]
+        issues = validate_project(self.iface, self.map_name(), layers)
+        if not issues:
+            return True
 
-        layer_name_dict = {}  # name / nReferences
+        box = QMessageBox(self)
+        box.setTextFormat(Qt.TextFormat.RichText)
+        box.setText(issues_to_html(issues))
+        if any(issue.level == ERROR for issue in issues):
+            box.setWindowTitle(self.tr("Project cannot be published yet"))
+            box.setIcon(QMessageBox.Icon.Critical)
+            box.setInformativeText(self.tr("Please fix the problems above, save the project and publish again."))
+            box.setStandardButtons(QMessageBox.StandardButton.Close)
+            box.exec()
+            return False
 
-        for layer in layers:
-            name = layer.customProperty('shortName', layer.name())
-
-            if name in layer_name_dict:
-                layer_name_dict[name] = layer_name_dict[name] + 1
-            else:
-                layer_name_dict[name] = 1
-
-        for key, value in layer_name_dict.items():
-            if value > 1:
-                same_layer_names.append(key)
-
-        return same_layer_names
-
-    def check_illegal_layer_names(self, layers):
-        illegal_layer_names = []
-#        layer_name_dict = {}  # name / nReferences
-
-        for layer in layers:
-            name = layer.customProperty('shortName', layer.name())
-            
-            if set(",.;:+/'").intersection(set(name)):
-                illegal_layer_names.append(name)
-
-        return illegal_layer_names
-
-    def collect_names(self,  item, name_list):
-            # Check if the element is a group
-            if item.nodeType() == QgsLayerTreeGroup:
-                # Add group name to list
-                name_list.append(item.name())
-
-                # In Case of group collect all child names
-                for child in item.children():
-                    collect_names(child, name_list)
-            else:
-                # If the element is a layer
-                # Add layername to list
-                name_list.append(item.name())
-
-    def check_duplicate_group_and_layer_names(self):
-            project = QgsProject.instance()
-            layer_and_group_names = []
-            root = project.layerTreeRoot()
-
-            for child in root.children():
-                self.collect_names(child,  layer_and_group_names)
-
-            visited = set()
-            duplicate = [layer for layer in layer_and_group_names if layer in visited or (visited.add(layer) or False)]
-
-            if duplicate == []:
-                return False, duplicate
-            else:
-                return True, duplicate
+        box.setWindowTitle(self.tr("Check before publishing"))
+        box.setIcon(QMessageBox.Icon.Warning)
+        box.setInformativeText(self.tr("The map can be published, but some parts may not work as expected. Publish anyway?"))
+        publish = box.addButton(self.tr("Publish anyway"), QMessageBox.ButtonRole.AcceptRole)
+        box.addButton(QMessageBox.StandardButton.Cancel)
+        box.setDefaultButton(publish)
+        box.exec()
+        return box.clickedButton() == publish
 
     def publish_map(self):
+        if not self.validate_before_publish():
+            self.statusBar().showMessage(self.tr("Cancelled"))
+            return
+
         with self.wait_cursor():
-            mapCrs = QgsProject.instance().crs()
-
-            crsError = ''
-            if not mapCrs.authid():
-                crsError = self.tr(
-                    "The project has an unknown CRS. Please set a valid map CRS in Project->Properties...->CRS before publishing!")
-
-            if "USER" in mapCrs.authid():
-                crsError = self.tr(
-                    "The project has a user defined CRS. The use of user defined CRS is not supported. Please correct the project CRS before publishing!")
-
-            if crsError:
-                QMessageBox.critical(None, self.tr('Error'), crsError)
-                return
-
-            #Read layers from the layertree, not from QgsProject. Due to a bug in QGIS, it sometimes happens that layers are still present in QgsProject even if they have been deleted in the user interface
-            layers = []
-            layerTreeLayers = self.iface.layerTreeView().layerTreeModel().rootGroup().findLayers()
-            for l in layerTreeLayers:
-                layers.append( l.layer() )
-
-            layerList = ''
-
-           # Remove extra characters like , ; : from layernames causing problems in QWC2
-            illegal_layer_names = self.check_illegal_layer_names(layers)
-            if len(illegal_layer_names) > 0:
-                QMessageBox.critical(None, self.tr('Error'), self.tr(
-                    "The following layer names do contain non allowed characters like ', . : ;' : {}. Please rename the layers and save the project before publishing.").format(illegal_layer_names))
-                return
-
-            # Check if layer and group names are unique
-            duplicate,  names = self.check_duplicate_group_and_layer_names()
-            if duplicate:
-                QMessageBox.critical(None, self.tr('Error'), self.tr(
-                    "The following layer and/or group names are not unique in the project:\n\n{}\n\nPlease rename the layers and/or the groups and save the project before publishing.").format(','.join(names)))
-                return
-
-            # make sure every layer has a unique WMS name
-            notUniqueLayerNames = self.check_same_layer_names(layers)
-            if len(notUniqueLayerNames) > 0:
-                QMessageBox.critical(None, self.tr('Error'), self.tr(
-                    "The following WMS layer names are not unique: {}. Please make sure the names are unique, then publish the project again. The layer WMS short name can be set in the layer properties dialog under 'QGIS Server -> Short name'.").format(notUniqueLayerNames))
-                return
-
-            for layer in layers:
-                if "USER" in layer.crs().authid():
-                    layerList += "'"+layer.name()+"' "
-
-            if len(layerList) > 0:
-                QMessageBox.warning(None, self.tr('Warning!'),  self.tr(
-                    "The layer(s) {layerlist} have user defined CRS. The use of user defined CRS is not supported. Please correct the CRS before publishing!").format(layerlist=layerList))
-                return
-
-            # check if several layers use the same wms name
-
-            # check if bottom layer is reprojected WMS/WMTS/XYZ and warn user that published webmap will be slow
-            layersRenderingOrder = self.iface.mapCanvas().mapSettings().layers()
-            if len(layersRenderingOrder) > 0:
-                bottomLayer = layersRenderingOrder[-1]
-                if bottomLayer.providerType() == 'wms' and bottomLayer.crs() != mapCrs:
-                    warningText = self.tr("""
-    The CRS of the background layer '{layerName}' is different to the  map CRS. This means that this layer will be reprojected in the published map and the webmap will therefore be slow. To improve this and make the webmap faster, go to
-
-    'Project -> Properties... -> CRS'
-
-    and set the map CRS to {layerCRS}. Continue publishing?""").format(
-                        layerName=bottomLayer.name(), layerCRS=bottomLayer.crs().authid())
-                    if QMessageBox.question(None, self.tr('Warning'), warningText, QMessageBox.StandardButton.Yes | QMessageBox.StandardButton.No, QMessageBox.StandardButton.Yes) == QMessageBox.StandardButton.No:
-                        return
-
             saved = self.check_project_saved()
             if not saved:
                 self.statusBar().showMessage(self.tr("Cancelled"))
