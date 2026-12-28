@@ -12,17 +12,17 @@
 <context>
     <name>BackgroundLayersMenu</name>
     <message>
-        <location filename="../background_layers_menu.py" line="186"/>
+        <location filename="../background_layers_menu.py" line="185"/>
         <source>Set api Key</source>
         <translation>API キーを設定</translation>
     </message>
     <message>
-        <location filename="../background_layers_menu.py" line="282"/>
+        <location filename="../background_layers_menu.py" line="281"/>
         <source>Error</source>
         <translation>エラー</translation>
     </message>
     <message>
-        <location filename="../background_layers_menu.py" line="282"/>
+        <location filename="../background_layers_menu.py" line="281"/>
         <source>A serious error has occurred during the coordinate transformation. Please set the reference system of the project to the WGS84 / Pseudo-Mercartor Projektion (EPSG: 3857) and reload the layer.</source>
         <translation>座標変換中に重大なエラーが発生しました。プロジェクトの座標参照系を WGS 84 / Pseudo-Mercator (EPSG:3857) に設定し、レイヤを再読み込みしてください。</translation>
     </message>
@@ -217,6 +217,174 @@ Please check the following points:&lt;br&gt;&lt;br&gt;
         <location filename="../mapsettingsdialog.py" line="380"/>
         <source>The user: %s has been deleted.</source>
         <translation>ユーザー %s を削除しました。</translation>
+    </message>
+</context>
+<context>
+    <name>ProjectValidator</name>
+    <message>
+        <location filename="../project_validator.py" line="53"/>
+        <source>group</source>
+        <translation>グループ</translation>
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="53"/>
+        <source>layer</source>
+        <translation>レイヤ</translation>
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="54"/>
+        <source>in group &apos;{}&apos;</source>
+        <translation>（グループ '{}' 内）</translation>
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="54"/>
+        <source>at the top level</source>
+        <translation>（最上位）</translation>
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="66"/>
+        <source>The project has no valid CRS.</source>
+        <translation>プロジェクトに有効な座標参照系がありません。</translation>
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="66"/>
+        <source>Set a CRS in Project &gt; Properties &gt; CRS.</source>
+        <translation>プロジェクト &gt; プロパティ &gt; 座標参照系（CRS） で座標参照系を設定してください。</translation>
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="69"/>
+        <source>The project uses a user-defined CRS, which is not supported.</source>
+        <translation>プロジェクトでユーザー定義の座標参照系が使われていますが、これはサポートされていません。</translation>
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="69"/>
+        <source>Choose a standard CRS in Project &gt; Properties &gt; CRS.</source>
+        <translation>プロジェクト &gt; プロパティ &gt; 座標参照系（CRS） で標準の座標参照系を選択してください。</translation>
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="73"/>
+        <source>These layers use a user-defined CRS, which is not supported:</source>
+        <translation>次のレイヤでユーザー定義の座標参照系が使われていますが、これはサポートされていません:</translation>
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="73"/>
+        <source>Set a standard CRS in the layer properties.</source>
+        <translation>レイヤのプロパティで標準の座標参照系を設定してください。</translation>
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="86"/>
+        <source>Some layers or groups have no name. The web map cannot be created:</source>
+        <translation>名前のないレイヤまたはグループがあります。Webマップを作成できません:</translation>
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="86"/>
+        <source>Give every layer and group a name in the Layers panel.</source>
+        <translation>レイヤパネルで、すべてのレイヤとグループに名前を付けてください。</translation>
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="91"/>
+        <source>These layer names contain characters that are not allowed ( , . ; : + / &apos; ):</source>
+        <translation>次のレイヤ名に使用できない文字（ , . ; : + / ' ）が含まれています:</translation>
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="91"/>
+        <source>Rename the layers, or set a short name in Layer properties &gt; QGIS Server.</source>
+        <translation>レイヤの名前を変更するか、レイヤのプロパティ &gt; QGIS Server で短い名前を設定してください。</translation>
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="96"/>
+        <source>These layer and/or group names are used more than once:</source>
+        <translation>次のレイヤ名またはグループ名が複数回使われています:</translation>
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="96"/>
+        <source>Give every layer and group a unique name.</source>
+        <translation>すべてのレイヤとグループに一意の名前を付けてください。</translation>
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="101"/>
+        <source>These WMS layer names (short names) are not unique:</source>
+        <translation>次のWMSレイヤ名（短い名前）が一意ではありません:</translation>
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="101"/>
+        <source>Make the short names unique in Layer properties &gt; QGIS Server &gt; Short name.</source>
+        <translation>レイヤのプロパティ &gt; QGIS Server &gt; 短い名前 で、短い名前を一意にしてください。</translation>
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="106"/>
+        <source>A layer or group has the same name as the map (&apos;{}&apos;). The web map cannot be created.</source>
+        <translation>マップと同じ名前（'{}'）のレイヤまたはグループがあります。Webマップを作成できません。</translation>
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="106"/>
+        <source>Rename the layer/group, or save the project under a different file name (the map name is the file name).</source>
+        <translation>レイヤ／グループの名前を変更するか、プロジェクトを別のファイル名で保存してください（マップ名はファイル名です）。</translation>
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="136"/>
+        <source>Check the names and short names of layers and groups.</source>
+        <translation>レイヤとグループの名前および短い名前を確認してください。</translation>
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="140"/>
+        <source>Rename the layer/group, or change the project short name/title in Project &gt; Properties &gt; QGIS Server.</source>
+        <translation>レイヤ／グループの名前を変更するか、プロジェクト &gt; プロパティ &gt; QGIS Server でプロジェクトの短い名前／タイトルを変更してください。</translation>
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="143"/>
+        <source>Set the encoding in Layer properties &gt; Source &gt; Data source encoding.</source>
+        <translation>レイヤのプロパティ &gt; ソース &gt; データソースのエンコーディング でエンコーディングを設定してください。</translation>
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="146"/>
+        <source>Check the settings in Project &gt; Properties &gt; QGIS Server.</source>
+        <translation>プロジェクト &gt; プロパティ &gt; QGIS Server の設定を確認してください。</translation>
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="155"/>
+        <source>&apos;Use layer ids as names&apos; is enabled, which is not properly supported by the web map.</source>
+        <translation>「レイヤIDを名前として使用」が有効になっていますが、Webマップでは正しくサポートされていません。</translation>
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="155"/>
+        <source>Disable it in Project &gt; Properties &gt; QGIS Server &gt; WMS.</source>
+        <translation>プロジェクト &gt; プロパティ &gt; QGIS Server &gt; WMS で無効にしてください。</translation>
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="164"/>
+        <source>These print layouts have no map item and will not be available for printing in the web map:</source>
+        <translation>次の印刷レイアウトにはマップアイテムがないため、Webマップで印刷に使用できません:</translation>
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="164"/>
+        <source>Add a map item to the layout, or delete layouts you do not need.</source>
+        <translation>レイアウトにマップアイテムを追加するか、不要なレイアウトを削除してください。</translation>
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="175"/>
+        <source>The background layer &apos;{}&apos; has a different CRS than the map, so the web map will be slow.</source>
+        <translation>背景レイヤ '{}' の座標参照系がマップと異なるため、Webマップの表示が遅くなります。</translation>
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="175"/>
+        <source>Set the map CRS to {} in Project &gt; Properties &gt; CRS.</source>
+        <translation>プロジェクト &gt; プロパティ &gt; 座標参照系（CRS） で、マップの座標参照系を {} に設定してください。</translation>
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="195"/>
+        <source>Must be fixed before publishing</source>
+        <translation>公開前に修正が必要</translation>
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="195"/>
+        <source>Warnings</source>
+        <translation>警告</translation>
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="210"/>
+        <source> and {} more</source>
+        <translation> ほか {} 件</translation>
     </message>
 </context>
 <context>
@@ -455,135 +623,135 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>QgisCloudPluginDialog</name>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="212"/>
+        <location filename="../qgiscloudplugindialog.py" line="213"/>
         <source>Privacy Policy</source>
         <translation>プライバシーポリシー</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="304"/>
+        <location filename="../qgiscloudplugindialog.py" line="305"/>
         <source>You can open the &lt;a href=&apos;{}&apos;&gt; online documentation&lt;/a&gt; here.</source>
         <translation>&lt;a href='{}'&gt;オンラインドキュメント&lt;/a&gt;はこちらから開けます。</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1274"/>
+        <location filename="../qgiscloudplugindialog.py" line="1172"/>
         <source>QGIS Cloud</source>
         <translation>QGIS Cloud</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="352"/>
+        <location filename="../qgiscloudplugindialog.py" line="353"/>
         <source>The map name has been changed to &apos;{name}&apos; to conform to allowed characters ({allowed_chars}).</source>
         <translation>使用できる文字 ({allowed_chars}) に合わせて、地図名を '{name}' に変更しました。</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="425"/>
+        <location filename="../qgiscloudplugindialog.py" line="426"/>
         <source>Welcome to QGIS Cloud</source>
         <translation>QGIS Cloud へようこそ</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="438"/>
+        <location filename="../qgiscloudplugindialog.py" line="439"/>
         <source>Publish, manage and share your QGIS projects online.</source>
         <translation>QGIS プロジェクトをオンラインで公開、管理、共有できます。</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="464"/>
+        <location filename="../qgiscloudplugindialog.py" line="465"/>
         <source>Sign up</source>
         <translation>新規登録</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="612"/>
+        <location filename="../qgiscloudplugindialog.py" line="613"/>
         <source>Accept new Privacy Policy</source>
         <translation>新しいプライバシーポリシーに同意する</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="612"/>
+        <location filename="../qgiscloudplugindialog.py" line="613"/>
         <source>Due to the GDPR qgiscloud.com has a new &lt;a href=&apos;http://qgiscloud.com/en/pages/privacy&apos;&gt; Privacy Policy &lt;/a&gt;.
                                 To continue using qgiscloud.com, you must accept the new policy. </source>
         <translation>GDPR に対応するため、qgiscloud.com は新しい&lt;a href='http://qgiscloud.com/en/pages/privacy'&gt;プライバシーポリシー&lt;/a&gt;を制定しました。qgiscloud.com を引き続きご利用いただくには、新しいポリシーに同意する必要があります。 </translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="636"/>
+        <location filename="../qgiscloudplugindialog.py" line="637"/>
         <source>New Version</source>
         <translation>新しいバージョン</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="636"/>
+        <location filename="../qgiscloudplugindialog.py" line="637"/>
         <source>New plugin release {version} is available! Please upgrade the QGIS Cloud plugin.</source>
         <translation>プラグインの新しいバージョン {version} が利用可能です。QGIS Cloud プラグインをアップグレードしてください。</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="642"/>
+        <location filename="../qgiscloudplugindialog.py" line="643"/>
         <source>Logged in as {0} ({1})</source>
         <translation>ログイン中: {0} ({1})</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="654"/>
+        <location filename="../qgiscloudplugindialog.py" line="655"/>
         <source>Logged in as {0} ({1})
 Paid until: {2}</source>
         <translation>ログイン中: {0} ({1})
 支払期限: {2}</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="660"/>
+        <location filename="../qgiscloudplugindialog.py" line="661"/>
         <source>Logged in as {0}</source>
         <translation>ログイン中: {0}</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="668"/>
+        <location filename="../qgiscloudplugindialog.py" line="669"/>
         <source>Unsupported versions detected. Please check your versions first!</source>
         <translation>サポートされていないバージョンが検出されました。まずバージョンを確認してください。</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="676"/>
+        <location filename="../qgiscloudplugindialog.py" line="677"/>
         <source>Account Disabled</source>
         <translation>アカウントが無効です</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="676"/>
+        <location filename="../qgiscloudplugindialog.py" line="677"/>
         <source>Account {username} is disabled! Please contact support@qgiscloud.com</source>
         <translation>アカウント {username} は無効になっています。support@qgiscloud.com までお問い合わせください</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="698"/>
+        <location filename="../qgiscloudplugindialog.py" line="699"/>
         <source>Login failed</source>
         <translation>ログインに失敗しました</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="683"/>
+        <location filename="../qgiscloudplugindialog.py" line="684"/>
         <source>Invalid authentication token</source>
         <translation>認証トークンが無効です</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="685"/>
+        <location filename="../qgiscloudplugindialog.py" line="686"/>
         <source>Login for user {username} failed</source>
         <translation>ユーザー {username} のログインに失敗しました</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="689"/>
+        <location filename="../qgiscloudplugindialog.py" line="690"/>
         <source>Wrong user name or password</source>
         <translation>ユーザー名またはパスワードが正しくありません</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="693"/>
+        <location filename="../qgiscloudplugindialog.py" line="694"/>
         <source>Login failed: %s</source>
         <translation>ログインに失敗しました: %s</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="705"/>
+        <location filename="../qgiscloudplugindialog.py" line="706"/>
         <source>Could not access {url}. Please check that the URL is written correctly. The error: was &apos;{e}&apos;</source>
         <translation>{url} にアクセスできませんでした。URL が正しく入力されているか確認してください。エラー: '{e}'</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="705"/>
+        <location filename="../qgiscloudplugindialog.py" line="706"/>
         <source>Could not resolve Host Name</source>
         <translation>ホスト名を解決できませんでした</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="715"/>
+        <location filename="../qgiscloudplugindialog.py" line="716"/>
         <source>No Database</source>
         <translation>データベースがありません</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="715"/>
+        <location filename="../qgiscloudplugindialog.py" line="716"/>
         <source>
 To work with QGIS Cloud you need at least one QGIS Cloud database. Creating a database can take a few minutes, please be patient.
 
@@ -596,109 +764,109 @@ QGIS Cloud を利用するには、QGIS Cloud データベースが少なくと�
 </translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1213"/>
+        <location filename="../qgiscloudplugindialog.py" line="755"/>
         <source>Warning!</source>
         <translation>警告</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="754"/>
+        <location filename="../qgiscloudplugindialog.py" line="755"/>
         <source>Number of %s permitted databases exceeded! Please upgrade your account!</source>
         <translation>許可されたデータベース数 (%s) を超えました。アカウントをアップグレードしてください。</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1231"/>
+        <location filename="../qgiscloudplugindialog.py" line="974"/>
         <source>Warning</source>
         <translation>警告</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="774"/>
+        <location filename="../qgiscloudplugindialog.py" line="775"/>
         <source>You have layers from database &quot;{name}&quot; loaded in your project! Do you want to remove them before you delete database &quot;{name}&quot;?</source>
         <translation>データベース &quot;{name}&quot; のレイヤがプロジェクトに読み込まれています。データベース &quot;{name}&quot; を削除する前に、これらのレイヤを取り除きますか?</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="793"/>
+        <location filename="../qgiscloudplugindialog.py" line="794"/>
         <source>Deletion of database &quot;{name}&quot; interrupted!</source>
         <translation>データベース &quot;{name}&quot; の削除を中断しました。</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="798"/>
+        <location filename="../qgiscloudplugindialog.py" line="799"/>
         <source>Delete QGIS Cloud database.</source>
         <translation>QGIS Cloud データベースを削除します。</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="799"/>
+        <location filename="../qgiscloudplugindialog.py" line="800"/>
         <source>Do you want to delete the database &quot;%s&quot;?</source>
         <translation>データベース &quot;%s&quot; を削除しますか?</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="894"/>
+        <location filename="../qgiscloudplugindialog.py" line="895"/>
         <source>No databases</source>
         <translation>データベースがありません</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="905"/>
+        <location filename="../qgiscloudplugindialog.py" line="906"/>
         <source>Select database</source>
         <translation>データベースを選択</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1706"/>
+        <location filename="../qgiscloudplugindialog.py" line="1604"/>
         <source>Save Project</source>
         <translation>プロジェクトを保存</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="926"/>
+        <location filename="../qgiscloudplugindialog.py" line="927"/>
         <source>Your actual project has changes. Do you want to save the project?</source>
         <translation>現在のプロジェクトには変更があります。プロジェクトを保存しますか?</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="949"/>
+        <location filename="../qgiscloudplugindialog.py" line="950"/>
         <source>Delete QGIS Cloud map.</source>
         <translation>QGIS Cloud の地図を削除します。</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="950"/>
+        <location filename="../qgiscloudplugindialog.py" line="951"/>
         <source>Do you want to delete the map &quot;%s&quot;?</source>
         <translation>地図 &quot;%s&quot; を削除しますか?</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="973"/>
+        <location filename="../qgiscloudplugindialog.py" line="974"/>
         <source>Deletion of map &quot;{name}&quot; interrupted!</source>
         <translation>地図 &quot;{name}&quot; の削除を中断しました。</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1084"/>
+        <location filename="../qgiscloudplugindialog.py" line="1085"/>
         <source>Project Modified</source>
         <translation>プロジェクトが変更されました</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1085"/>
+        <location filename="../qgiscloudplugindialog.py" line="1086"/>
         <source>The project has been modified.</source>
         <translation>プロジェクトは変更されています。</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1086"/>
+        <location filename="../qgiscloudplugindialog.py" line="1087"/>
         <source>The project needs to be saved before it can be published. Proceed?</source>
         <translation>公開する前にプロジェクトを保存する必要があります。続行しますか?</translation>
     </message>
     <message>
         <location filename="../qgiscloudplugindialog.py" line="1168"/>
         <source>The project has an unknown CRS. Please set a valid map CRS in Project-&gt;Properties...-&gt;CRS before publishing!</source>
-        <translation>プロジェクトの座標参照系が不明です。公開する前に、プロジェクト -&gt; プロパティ... -&gt; 座標参照系（CRS） で有効な座標参照系を設定してください。</translation>
+        <translation type="obsolete">プロジェクトの座標参照系が不明です。公開する前に、プロジェクト -&gt; プロパティ... -&gt; 座標参照系（CRS） で有効な座標参照系を設定してください。</translation>
     </message>
     <message>
         <location filename="../qgiscloudplugindialog.py" line="1172"/>
         <source>The project has a user defined CRS. The use of user defined CRS is not supported. Please correct the project CRS before publishing!</source>
-        <translation>プロジェクトにはユーザー定義の座標参照系が設定されていますが、これはサポートされていません。公開する前にプロジェクトの座標参照系を修正してください。</translation>
+        <translation type="obsolete">プロジェクトにはユーザー定義の座標参照系が設定されていますが、これはサポートされていません。公開する前にプロジェクトの座標参照系を修正してください。</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1735"/>
+        <location filename="../qgiscloudplugindialog.py" line="1633"/>
         <source>Error</source>
         <translation>エラー</translation>
     </message>
     <message>
         <location filename="../qgiscloudplugindialog.py" line="1190"/>
         <source>The following layer names do contain non allowed characters like &apos;, . : ;&apos; : {}. Please rename the layers and save the project before publishing.</source>
-        <translation>次のレイヤ名には ', . : ;' などの使用できない文字が含まれています: {}。公開する前にレイヤ名を変更し、プロジェクトを保存してください。</translation>
+        <translation type="obsolete">次のレイヤ名には ', . : ;' などの使用できない文字が含まれています: {}。公開する前にレイヤ名を変更し、プロジェクトを保存してください。</translation>
     </message>
     <message>
         <location filename="../qgiscloudplugindialog.py" line="1197"/>
@@ -707,7 +875,7 @@ QGIS Cloud を利用するには、QGIS Cloud データベースが少なくと�
 {}
 
 Please rename the layers and/or the groups and save the project before publishing.</source>
-        <translation>次のレイヤ名またはグループ名がプロジェクト内で一意ではありません:
+        <translation type="obsolete">次のレイヤ名またはグループ名がプロジェクト内で一意ではありません:
 
 {}
 
@@ -716,12 +884,12 @@ Please rename the layers and/or the groups and save the project before publishin
     <message>
         <location filename="../qgiscloudplugindialog.py" line="1204"/>
         <source>The following WMS layer names are not unique: {}. Please make sure the names are unique, then publish the project again. The layer WMS short name can be set in the layer properties dialog under &apos;QGIS Server -&gt; Short name&apos;.</source>
-        <translation>次の WMS レイヤ名が一意ではありません: {}。名前を一意にしてから、プロジェクトを再度公開してください。レイヤの WMS 短い名前は、レイヤのプロパティの 'QGISサーバー -&gt; 短い名前' で設定できます。</translation>
+        <translation type="obsolete">次の WMS レイヤ名が一意ではありません: {}。名前を一意にしてから、プロジェクトを再度公開してください。レイヤの WMS 短い名前は、レイヤのプロパティの 'QGISサーバー -&gt; 短い名前' で設定できます。</translation>
     </message>
     <message>
         <location filename="../qgiscloudplugindialog.py" line="1213"/>
         <source>The layer(s) {layerlist} have user defined CRS. The use of user defined CRS is not supported. Please correct the CRS before publishing!</source>
-        <translation>レイヤ {layerlist} にはユーザー定義の座標参照系が設定されていますが、これはサポートされていません。公開する前に座標参照系を修正してください。</translation>
+        <translation type="obsolete">レイヤ {layerlist} にはユーザー定義の座標参照系が設定されていますが、これはサポートされていません。公開する前に座標参照系を修正してください。</translation>
     </message>
     <message>
         <location filename="../qgiscloudplugindialog.py" line="1224"/>
@@ -731,7 +899,7 @@ Please rename the layers and/or the groups and save the project before publishin
     &apos;Project -&gt; Properties... -&gt; CRS&apos;
 
     and set the map CRS to {layerCRS}. Continue publishing?</source>
-        <translation>
+        <translation type="obsolete">
 背景レイヤ '{layerName}' の座標参照系が地図の座標参照系と異なります。そのため、公開された地図ではこのレイヤが再投影され、Web 地図の表示が遅くなります。Web 地図を高速にするには、
 
 'プロジェクト -&gt; プロパティ... -&gt; 座標参照系（CRS）'
@@ -739,17 +907,17 @@ Please rename the layers and/or the groups and save the project before publishin
 で地図の座標参照系を {layerCRS} に設定してください。公開を続行しますか?</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1236"/>
+        <location filename="../qgiscloudplugindialog.py" line="1134"/>
         <source>Cancelled</source>
         <translation>キャンセルしました</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1238"/>
+        <location filename="../qgiscloudplugindialog.py" line="1136"/>
         <source>Publishing map</source>
         <translation>地図を公開しています</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1254"/>
+        <location filename="../qgiscloudplugindialog.py" line="1152"/>
         <source>
     The name of the QGIS project
 
@@ -764,37 +932,37 @@ QGIS プロジェクト名
 は無効です。拡張子が 'qgs.qgz' になっており、これは使用できません。プロジェクト名を修正して、もう一度公開してください。</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1273"/>
+        <location filename="../qgiscloudplugindialog.py" line="1171"/>
         <source>Map {} successfully published</source>
         <translation>地図 {} を公開しました</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1278"/>
+        <location filename="../qgiscloudplugindialog.py" line="1176"/>
         <source>Error uploading project</source>
         <translation>プロジェクトのアップロード中にエラーが発生しました</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1323"/>
+        <location filename="../qgiscloudplugindialog.py" line="1221"/>
         <source>An error occured.</source>
         <translation>エラーが発生しました。</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1284"/>
+        <location filename="../qgiscloudplugindialog.py" line="1182"/>
         <source>Uploading SVG symbols</source>
         <translation>SVG シンボルをアップロードしています</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1323"/>
+        <location filename="../qgiscloudplugindialog.py" line="1221"/>
         <source>Error checking local data sources</source>
         <translation>ローカルデータソースの確認中にエラーが発生しました</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1335"/>
+        <location filename="../qgiscloudplugindialog.py" line="1233"/>
         <source>Local layers found</source>
         <translation>ローカルレイヤが見つかりました</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1336"/>
+        <location filename="../qgiscloudplugindialog.py" line="1234"/>
         <source>Some layers are using local data. Please upload local layers to your cloud database in the &apos;Upload Data&apos; tab before publishing.
 
 </source>
@@ -803,19 +971,19 @@ QGIS プロジェクト名
 </translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1340"/>
+        <location filename="../qgiscloudplugindialog.py" line="1238"/>
         <source>Unsupported layers found</source>
         <translation>サポートされていないレイヤが見つかりました</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1342"/>
+        <location filename="../qgiscloudplugindialog.py" line="1240"/>
         <source>  -  %s (%s)
 </source>
         <translation>  -  %s (%s)
 </translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1344"/>
+        <location filename="../qgiscloudplugindialog.py" line="1242"/>
         <source>
 Please remove or replace above layers before publishing your map.
 </source>
@@ -824,52 +992,52 @@ Please remove or replace above layers before publishing your map.
 </translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1383"/>
+        <location filename="../qgiscloudplugindialog.py" line="1281"/>
         <source>Layer error</source>
         <translation>レイヤエラー</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1383"/>
+        <location filename="../qgiscloudplugindialog.py" line="1281"/>
         <source>Error accessing the layer:{}</source>
         <translation>レイヤへのアクセス中にエラーが発生しました: {}</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1406"/>
+        <location filename="../qgiscloudplugindialog.py" line="1304"/>
         <source>Unsupported geometry type</source>
         <translation>サポートされていないジオメトリ型</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1406"/>
+        <location filename="../qgiscloudplugindialog.py" line="1304"/>
         <source>Unsupported geometry type &apos;{type}&apos; in layer &apos;{layer}&apos;</source>
         <translation>レイヤ '{layer}' のジオメトリ型 '{type}' はサポートされていません</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1412"/>
+        <location filename="../qgiscloudplugindialog.py" line="1310"/>
         <source>Note: OGR features will be converted to MULTI-type</source>
         <translation>注意: OGR の地物は MULTI 型に変換されます</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1421"/>
+        <location filename="../qgiscloudplugindialog.py" line="1319"/>
         <source>QGIS Cloud supports only Authority EPSG, IAU_2015 or ESRI reference systems</source>
         <translation>QGIS Cloud がサポートしているのは、EPSG、IAU_2015、ESRI の機関による参照系のみです</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1466"/>
+        <location filename="../qgiscloudplugindialog.py" line="1364"/>
         <source>Updated local data sources</source>
         <translation>ローカルデータソースを更新しました</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1502"/>
+        <location filename="../qgiscloudplugindialog.py" line="1400"/>
         <source>Unknown type</source>
         <translation>不明な型</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1565"/>
+        <location filename="../qgiscloudplugindialog.py" line="1463"/>
         <source>Table name too long</source>
         <translation>テーブル名が長すぎます</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1565"/>
+        <location filename="../qgiscloudplugindialog.py" line="1463"/>
         <source>The name of table
 
 {table_name}
@@ -888,72 +1056,72 @@ Should the table name be shortened automatically?
 </translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1621"/>
+        <location filename="../qgiscloudplugindialog.py" line="1519"/>
         <source>No database available</source>
         <translation>利用できるデータベースがありません</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1621"/>
+        <location filename="../qgiscloudplugindialog.py" line="1519"/>
         <source>Please create a database in the &apos;Account&apos; tab.</source>
         <translation>'アカウント' タブでデータベースを作成してください。</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1626"/>
+        <location filename="../qgiscloudplugindialog.py" line="1524"/>
         <source>No database selected</source>
         <translation>データベースが選択されていません</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1626"/>
+        <location filename="../qgiscloudplugindialog.py" line="1524"/>
         <source>Please select a database to upload data.</source>
         <translation>データをアップロードするデータベースを選択してください。</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1636"/>
+        <location filename="../qgiscloudplugindialog.py" line="1534"/>
         <source>Network Error</source>
         <translation>ネットワークエラー</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1636"/>
+        <location filename="../qgiscloudplugindialog.py" line="1534"/>
         <source>Could not connect to database server ({0}) on port {1}. Please contact your system administrator or internet provider to open port {1} in the firewall</source>
         <translation>データベースサーバー ({0}) のポート {1} に接続できませんでした。システム管理者またはインターネットプロバイダーに、ファイアウォールでポート {1} を開けるよう依頼してください。</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1643"/>
+        <location filename="../qgiscloudplugindialog.py" line="1541"/>
         <source>Uploading data...</source>
         <translation>データをアップロードしています...</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1670"/>
+        <location filename="../qgiscloudplugindialog.py" line="1568"/>
         <source>Upload errors occurred</source>
         <translation>アップロード中にエラーが発生しました</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1670"/>
+        <location filename="../qgiscloudplugindialog.py" line="1568"/>
         <source>Upload errors occurred. Not all data could be uploaded.</source>
         <translation>アップロード中にエラーが発生しました。一部のデータをアップロードできませんでした。</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1693"/>
+        <location filename="../qgiscloudplugindialog.py" line="1591"/>
         <source>Upload complete. The local layers in the project were replaced with the layers uploaded to the qgiscloud database.</source>
         <translation>アップロードが完了しました。プロジェクト内のローカルレイヤは、QGIS Cloud データベースにアップロードされたレイヤに置き換えられました。</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1697"/>
+        <location filename="../qgiscloudplugindialog.py" line="1595"/>
         <source>Choose were to save the modified project:</source>
         <translation>変更したプロジェクトの保存先を選択してください:</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1706"/>
+        <location filename="../qgiscloudplugindialog.py" line="1604"/>
         <source>QGIS Project Files</source>
         <translation>QGIS プロジェクトファイル</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1733"/>
+        <location filename="../qgiscloudplugindialog.py" line="1631"/>
         <source>QGIS Cloud Error</source>
         <translation>QGIS Cloud エラー</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1837"/>
+        <location filename="../qgiscloudplugindialog.py" line="1735"/>
         <source>Used DB Storage: </source>
         <translation>使用中の DB 容量: </translation>
     </message>
@@ -961,6 +1129,31 @@ Should the table name be shortened automatically?
         <location filename="../db_connection_cfg.py" line="139"/>
         <source>host: %s port: %s database: %s username: %s password: %s</source>
         <translation>ホスト: %s ポート: %s データベース: %s ユーザー名: %s パスワード: %s</translation>
+    </message>
+    <message>
+        <location filename="../qgiscloudplugindialog.py" line="1110"/>
+        <source>Project cannot be published yet</source>
+        <translation>プロジェクトはまだ公開できません</translation>
+    </message>
+    <message>
+        <location filename="../qgiscloudplugindialog.py" line="1112"/>
+        <source>Please fix the problems above, save the project and publish again.</source>
+        <translation>上記の問題を修正し、プロジェクトを保存してから再度公開してください。</translation>
+    </message>
+    <message>
+        <location filename="../qgiscloudplugindialog.py" line="1117"/>
+        <source>Check before publishing</source>
+        <translation>公開前のチェック</translation>
+    </message>
+    <message>
+        <location filename="../qgiscloudplugindialog.py" line="1119"/>
+        <source>The map can be published, but some parts may not work as expected. Publish anyway?</source>
+        <translation>マップは公開できますが、一部が期待どおりに動作しない可能性があります。このまま公開しますか？</translation>
+    </message>
+    <message>
+        <location filename="../qgiscloudplugindialog.py" line="1120"/>
+        <source>Publish anyway</source>
+        <translation>このまま公開</translation>
     </message>
 </context>
 <context>
