@@ -12,17 +12,17 @@
 <context>
     <name>BackgroundLayersMenu</name>
     <message>
-        <location filename="../background_layers_menu.py" line="282"/>
+        <location filename="../background_layers_menu.py" line="281"/>
         <source>Error</source>
         <translation>Error</translation>
     </message>
     <message>
-        <location filename="../background_layers_menu.py" line="282"/>
+        <location filename="../background_layers_menu.py" line="281"/>
         <source>A serious error has occurred during the coordinate transformation. Please set the reference system of the project to the WGS84 / Pseudo-Mercartor Projektion (EPSG: 3857) and reload the layer.</source>
         <translation>Se ha producido un error grave durante la transformación de coordenadas. Establezca el SRC del proyecto en WGS 84 / Pseudo-Mercator (EPSG:3857) y vuelva a cargar la capa.</translation>
     </message>
     <message>
-        <location filename="../background_layers_menu.py" line="186"/>
+        <location filename="../background_layers_menu.py" line="185"/>
         <source>Set api Key</source>
         <translation>Establecer clave de API</translation>
     </message>
@@ -217,6 +217,174 @@ Compruebe lo siguiente:&lt;br&gt;&lt;br&gt;
         <location filename="../mapsettingsdialog.py" line="380"/>
         <source>The user: %s has been deleted.</source>
         <translation>Se ha eliminado el usuario %s.</translation>
+    </message>
+</context>
+<context>
+    <name>ProjectValidator</name>
+    <message>
+        <location filename="../project_validator.py" line="53"/>
+        <source>group</source>
+        <translation>grupo</translation>
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="53"/>
+        <source>layer</source>
+        <translation>capa</translation>
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="54"/>
+        <source>in group &apos;{}&apos;</source>
+        <translation>en el grupo '{}'</translation>
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="54"/>
+        <source>at the top level</source>
+        <translation>en el nivel superior</translation>
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="66"/>
+        <source>The project has no valid CRS.</source>
+        <translation>El proyecto no tiene un SRC válido.</translation>
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="66"/>
+        <source>Set a CRS in Project &gt; Properties &gt; CRS.</source>
+        <translation>Establezca un SRC en Proyecto &gt; Propiedades &gt; SRC.</translation>
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="69"/>
+        <source>The project uses a user-defined CRS, which is not supported.</source>
+        <translation>El proyecto usa un SRC definido por el usuario, que no es compatible.</translation>
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="69"/>
+        <source>Choose a standard CRS in Project &gt; Properties &gt; CRS.</source>
+        <translation>Elija un SRC estándar en Proyecto &gt; Propiedades &gt; SRC.</translation>
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="73"/>
+        <source>These layers use a user-defined CRS, which is not supported:</source>
+        <translation>Estas capas usan un SRC definido por el usuario, que no es compatible:</translation>
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="73"/>
+        <source>Set a standard CRS in the layer properties.</source>
+        <translation>Establezca un SRC estándar en las propiedades de la capa.</translation>
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="86"/>
+        <source>Some layers or groups have no name. The web map cannot be created:</source>
+        <translation>Algunas capas o grupos no tienen nombre. No se puede crear el mapa web:</translation>
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="86"/>
+        <source>Give every layer and group a name in the Layers panel.</source>
+        <translation>Ponga nombre a cada capa y grupo en el panel Capas.</translation>
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="91"/>
+        <source>These layer names contain characters that are not allowed ( , . ; : + / &apos; ):</source>
+        <translation>Estos nombres de capa contienen caracteres no permitidos ( , . ; : + / ' ):</translation>
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="91"/>
+        <source>Rename the layers, or set a short name in Layer properties &gt; QGIS Server.</source>
+        <translation>Cambie el nombre de las capas o establezca un nombre corto en Propiedades de la capa &gt; QGIS Server.</translation>
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="96"/>
+        <source>These layer and/or group names are used more than once:</source>
+        <translation>Estos nombres de capa o de grupo se usan más de una vez:</translation>
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="96"/>
+        <source>Give every layer and group a unique name.</source>
+        <translation>Ponga un nombre único a cada capa y grupo.</translation>
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="101"/>
+        <source>These WMS layer names (short names) are not unique:</source>
+        <translation>Estos nombres WMS de capa (nombres cortos) no son únicos:</translation>
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="101"/>
+        <source>Make the short names unique in Layer properties &gt; QGIS Server &gt; Short name.</source>
+        <translation>Haga que los nombres cortos sean únicos en Propiedades de la capa &gt; QGIS Server &gt; Nombre corto.</translation>
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="106"/>
+        <source>A layer or group has the same name as the map (&apos;{}&apos;). The web map cannot be created.</source>
+        <translation>Una capa o un grupo tiene el mismo nombre que el mapa ('{}'). No se puede crear el mapa web.</translation>
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="106"/>
+        <source>Rename the layer/group, or save the project under a different file name (the map name is the file name).</source>
+        <translation>Cambie el nombre de la capa o del grupo, o guarde el proyecto con otro nombre de archivo (el nombre del mapa es el nombre del archivo).</translation>
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="136"/>
+        <source>Check the names and short names of layers and groups.</source>
+        <translation>Revise los nombres y los nombres cortos de las capas y los grupos.</translation>
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="140"/>
+        <source>Rename the layer/group, or change the project short name/title in Project &gt; Properties &gt; QGIS Server.</source>
+        <translation>Cambie el nombre de la capa o del grupo, o cambie el nombre corto o el título del proyecto en Proyecto &gt; Propiedades &gt; QGIS Server.</translation>
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="143"/>
+        <source>Set the encoding in Layer properties &gt; Source &gt; Data source encoding.</source>
+        <translation>Establezca la codificación en Propiedades de la capa &gt; Fuente &gt; Codificación de la fuente de datos.</translation>
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="146"/>
+        <source>Check the settings in Project &gt; Properties &gt; QGIS Server.</source>
+        <translation>Revise la configuración en Proyecto &gt; Propiedades &gt; QGIS Server.</translation>
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="155"/>
+        <source>&apos;Use layer ids as names&apos; is enabled, which is not properly supported by the web map.</source>
+        <translation>La opción 'Usar los ID de capa como nombres' está activada, y el mapa web no la admite correctamente.</translation>
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="155"/>
+        <source>Disable it in Project &gt; Properties &gt; QGIS Server &gt; WMS.</source>
+        <translation>Desactívela en Proyecto &gt; Propiedades &gt; QGIS Server &gt; WMS.</translation>
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="164"/>
+        <source>These print layouts have no map item and will not be available for printing in the web map:</source>
+        <translation>Estos diseños de impresión no tienen ningún elemento de mapa y no estarán disponibles para imprimir en el mapa web:</translation>
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="164"/>
+        <source>Add a map item to the layout, or delete layouts you do not need.</source>
+        <translation>Añada un elemento de mapa al diseño o elimine los diseños que no necesite.</translation>
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="175"/>
+        <source>The background layer &apos;{}&apos; has a different CRS than the map, so the web map will be slow.</source>
+        <translation>La capa de fondo '{}' tiene un SRC distinto al del mapa, por lo que el mapa web será lento.</translation>
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="175"/>
+        <source>Set the map CRS to {} in Project &gt; Properties &gt; CRS.</source>
+        <translation>Establezca el SRC del mapa en {} en Proyecto &gt; Propiedades &gt; SRC.</translation>
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="195"/>
+        <source>Must be fixed before publishing</source>
+        <translation>Hay que corregir antes de publicar</translation>
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="195"/>
+        <source>Warnings</source>
+        <translation>Advertencias</translation>
+    </message>
+    <message>
+        <location filename="../project_validator.py" line="210"/>
+        <source> and {} more</source>
+        <translation> y {} más</translation>
     </message>
 </context>
 <context>
@@ -455,17 +623,17 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>QgisCloudPluginDialog</name>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="425"/>
+        <location filename="../qgiscloudplugindialog.py" line="426"/>
         <source>Welcome to QGIS Cloud</source>
         <translation>Bienvenido a QGIS Cloud</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="438"/>
+        <location filename="../qgiscloudplugindialog.py" line="439"/>
         <source>Publish, manage and share your QGIS projects online.</source>
         <translation>Publique, gestione y comparta sus proyectos de QGIS en línea.</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="464"/>
+        <location filename="../qgiscloudplugindialog.py" line="465"/>
         <source>Sign up</source>
         <translation>Registrarse</translation>
     </message>
@@ -475,147 +643,147 @@ p, li { white-space: pre-wrap; }
         <translation>servidor: %s puerto: %s base de datos: %s usuario: %s contraseña: %s</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="636"/>
+        <location filename="../qgiscloudplugindialog.py" line="637"/>
         <source>New Version</source>
         <translation>Nueva versión</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="636"/>
+        <location filename="../qgiscloudplugindialog.py" line="637"/>
         <source>New plugin release {version} is available! Please upgrade the QGIS Cloud plugin.</source>
         <translation>¡Está disponible la nueva versión {version} del complemento! Actualice el complemento QGIS Cloud.</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1274"/>
+        <location filename="../qgiscloudplugindialog.py" line="1172"/>
         <source>QGIS Cloud</source>
         <translation>QGIS Cloud</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="668"/>
+        <location filename="../qgiscloudplugindialog.py" line="669"/>
         <source>Unsupported versions detected. Please check your versions first!</source>
         <translation>Se han detectado versiones no compatibles. ¡Compruebe primero sus versiones!</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="676"/>
+        <location filename="../qgiscloudplugindialog.py" line="677"/>
         <source>Account Disabled</source>
         <translation>Cuenta desactivada</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="676"/>
+        <location filename="../qgiscloudplugindialog.py" line="677"/>
         <source>Account {username} is disabled! Please contact support@qgiscloud.com</source>
         <translation>¡La cuenta {username} está desactivada! Póngase en contacto con support@qgiscloud.com</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="685"/>
+        <location filename="../qgiscloudplugindialog.py" line="686"/>
         <source>Login for user {username} failed</source>
         <translation>Error al iniciar sesión con el usuario {username}</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="689"/>
+        <location filename="../qgiscloudplugindialog.py" line="690"/>
         <source>Wrong user name or password</source>
         <translation>Nombre de usuario o contraseña incorrectos</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="698"/>
+        <location filename="../qgiscloudplugindialog.py" line="699"/>
         <source>Login failed</source>
         <translation>Error al iniciar sesión</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="693"/>
+        <location filename="../qgiscloudplugindialog.py" line="694"/>
         <source>Login failed: %s</source>
         <translation>Error al iniciar sesión: %s</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1213"/>
+        <location filename="../qgiscloudplugindialog.py" line="755"/>
         <source>Warning!</source>
         <translation>¡Atención!</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="754"/>
+        <location filename="../qgiscloudplugindialog.py" line="755"/>
         <source>Number of %s permitted databases exceeded! Please upgrade your account!</source>
         <translation>¡Se ha superado el número de bases de datos permitidas (%s)! Mejore su cuenta.</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1231"/>
+        <location filename="../qgiscloudplugindialog.py" line="974"/>
         <source>Warning</source>
         <translation>Atención</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="798"/>
+        <location filename="../qgiscloudplugindialog.py" line="799"/>
         <source>Delete QGIS Cloud database.</source>
         <translation>Eliminar la base de datos de QGIS Cloud.</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="894"/>
+        <location filename="../qgiscloudplugindialog.py" line="895"/>
         <source>No databases</source>
         <translation>No hay bases de datos</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="905"/>
+        <location filename="../qgiscloudplugindialog.py" line="906"/>
         <source>Select database</source>
         <translation>Seleccionar base de datos</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1084"/>
+        <location filename="../qgiscloudplugindialog.py" line="1085"/>
         <source>Project Modified</source>
         <translation>Proyecto modificado</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1085"/>
+        <location filename="../qgiscloudplugindialog.py" line="1086"/>
         <source>The project has been modified.</source>
         <translation>El proyecto se ha modificado.</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1086"/>
+        <location filename="../qgiscloudplugindialog.py" line="1087"/>
         <source>The project needs to be saved before it can be published. Proceed?</source>
         <translation>Es necesario guardar el proyecto antes de publicarlo. ¿Desea continuar?</translation>
     </message>
     <message>
         <location filename="../qgiscloudplugindialog.py" line="1172"/>
         <source>The project has a user defined CRS. The use of user defined CRS is not supported. Please correct the project CRS before publishing!</source>
-        <translation>El proyecto tiene un SRC definido por el usuario, que no es compatible. ¡Corrija el SRC del proyecto antes de publicarlo!</translation>
+        <translation type="obsolete">El proyecto tiene un SRC definido por el usuario, que no es compatible. ¡Corrija el SRC del proyecto antes de publicarlo!</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1236"/>
+        <location filename="../qgiscloudplugindialog.py" line="1134"/>
         <source>Cancelled</source>
         <translation>Cancelado</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1238"/>
+        <location filename="../qgiscloudplugindialog.py" line="1136"/>
         <source>Publishing map</source>
         <translation>Publicando el mapa</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1278"/>
+        <location filename="../qgiscloudplugindialog.py" line="1176"/>
         <source>Error uploading project</source>
         <translation>Error al subir el proyecto</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1323"/>
+        <location filename="../qgiscloudplugindialog.py" line="1221"/>
         <source>An error occured.</source>
         <translation>Se ha producido un error.</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1284"/>
+        <location filename="../qgiscloudplugindialog.py" line="1182"/>
         <source>Uploading SVG symbols</source>
         <translation>Subiendo símbolos SVG</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1323"/>
+        <location filename="../qgiscloudplugindialog.py" line="1221"/>
         <source>Error checking local data sources</source>
         <translation>Error al comprobar las fuentes de datos locales</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1335"/>
+        <location filename="../qgiscloudplugindialog.py" line="1233"/>
         <source>Local layers found</source>
         <translation>Se han encontrado capas locales</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1340"/>
+        <location filename="../qgiscloudplugindialog.py" line="1238"/>
         <source>Unsupported layers found</source>
         <translation>Se han encontrado capas no compatibles</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1344"/>
+        <location filename="../qgiscloudplugindialog.py" line="1242"/>
         <source>
 Please remove or replace above layers before publishing your map.
 </source>
@@ -624,112 +792,112 @@ Elimine o sustituya las capas anteriores antes de publicar el mapa.
 </translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1406"/>
+        <location filename="../qgiscloudplugindialog.py" line="1304"/>
         <source>Unsupported geometry type</source>
         <translation>Tipo de geometría no compatible</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1406"/>
+        <location filename="../qgiscloudplugindialog.py" line="1304"/>
         <source>Unsupported geometry type &apos;{type}&apos; in layer &apos;{layer}&apos;</source>
         <translation>Tipo de geometría '{type}' no compatible en la capa '{layer}'</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1412"/>
+        <location filename="../qgiscloudplugindialog.py" line="1310"/>
         <source>Note: OGR features will be converted to MULTI-type</source>
         <translation>Nota: los objetos espaciales OGR se convertirán a tipo MULTI</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1466"/>
+        <location filename="../qgiscloudplugindialog.py" line="1364"/>
         <source>Updated local data sources</source>
         <translation>Fuentes de datos locales actualizadas</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1502"/>
+        <location filename="../qgiscloudplugindialog.py" line="1400"/>
         <source>Unknown type</source>
         <translation>Tipo desconocido</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1621"/>
+        <location filename="../qgiscloudplugindialog.py" line="1519"/>
         <source>No database available</source>
         <translation>No hay ninguna base de datos disponible</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1621"/>
+        <location filename="../qgiscloudplugindialog.py" line="1519"/>
         <source>Please create a database in the &apos;Account&apos; tab.</source>
         <translation>Cree una base de datos en la pestaña 'Cuenta'.</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1626"/>
+        <location filename="../qgiscloudplugindialog.py" line="1524"/>
         <source>No database selected</source>
         <translation>No se ha seleccionado ninguna base de datos</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1626"/>
+        <location filename="../qgiscloudplugindialog.py" line="1524"/>
         <source>Please select a database to upload data.</source>
         <translation>Seleccione una base de datos para subir los datos.</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1636"/>
+        <location filename="../qgiscloudplugindialog.py" line="1534"/>
         <source>Network Error</source>
         <translation>Error de red</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1636"/>
+        <location filename="../qgiscloudplugindialog.py" line="1534"/>
         <source>Could not connect to database server ({0}) on port {1}. Please contact your system administrator or internet provider to open port {1} in the firewall</source>
         <translation>No se pudo conectar con el servidor de base de datos ({0}) en el puerto {1}. Pida a su administrador de sistemas o a su proveedor de Internet que abra el puerto {1} en el cortafuegos.</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1643"/>
+        <location filename="../qgiscloudplugindialog.py" line="1541"/>
         <source>Uploading data...</source>
         <translation>Subiendo datos...</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1670"/>
+        <location filename="../qgiscloudplugindialog.py" line="1568"/>
         <source>Upload errors occurred</source>
         <translation>Se han producido errores al subir los datos</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1670"/>
+        <location filename="../qgiscloudplugindialog.py" line="1568"/>
         <source>Upload errors occurred. Not all data could be uploaded.</source>
         <translation>Se han producido errores al subir los datos. No se han podido subir todos los datos.</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1706"/>
+        <location filename="../qgiscloudplugindialog.py" line="1604"/>
         <source>Save Project</source>
         <translation>Guardar proyecto</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1693"/>
+        <location filename="../qgiscloudplugindialog.py" line="1591"/>
         <source>Upload complete. The local layers in the project were replaced with the layers uploaded to the qgiscloud database.</source>
         <translation>Subida completada. Las capas locales del proyecto se han sustituido por las capas subidas a la base de datos de QGIS Cloud.</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1697"/>
+        <location filename="../qgiscloudplugindialog.py" line="1595"/>
         <source>Choose were to save the modified project:</source>
         <translation>Elija dónde guardar el proyecto modificado:</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1706"/>
+        <location filename="../qgiscloudplugindialog.py" line="1604"/>
         <source>QGIS Project Files</source>
         <translation>Archivos de proyecto de QGIS</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1733"/>
+        <location filename="../qgiscloudplugindialog.py" line="1631"/>
         <source>QGIS Cloud Error</source>
         <translation>Error de QGIS Cloud</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1735"/>
+        <location filename="../qgiscloudplugindialog.py" line="1633"/>
         <source>Error</source>
         <translation>Error</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1837"/>
+        <location filename="../qgiscloudplugindialog.py" line="1735"/>
         <source>Used DB Storage: </source>
         <translation>Espacio usado en la BD: </translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1336"/>
+        <location filename="../qgiscloudplugindialog.py" line="1234"/>
         <source>Some layers are using local data. Please upload local layers to your cloud database in the &apos;Upload Data&apos; tab before publishing.
 
 </source>
@@ -738,69 +906,69 @@ Elimine o sustituya las capas anteriores antes de publicar el mapa.
 </translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="212"/>
+        <location filename="../qgiscloudplugindialog.py" line="213"/>
         <source>Privacy Policy</source>
         <translation>Política de privacidad</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="612"/>
+        <location filename="../qgiscloudplugindialog.py" line="613"/>
         <source>Accept new Privacy Policy</source>
         <translation>Aceptar la nueva política de privacidad</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="642"/>
+        <location filename="../qgiscloudplugindialog.py" line="643"/>
         <source>Logged in as {0} ({1})</source>
         <translation>Sesión iniciada como {0} ({1})</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="660"/>
+        <location filename="../qgiscloudplugindialog.py" line="661"/>
         <source>Logged in as {0}</source>
         <translation>Sesión iniciada como {0}</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="774"/>
+        <location filename="../qgiscloudplugindialog.py" line="775"/>
         <source>You have layers from database &quot;{name}&quot; loaded in your project! Do you want to remove them before you delete database &quot;{name}&quot;?</source>
         <translation>¡Tiene capas de la base de datos &quot;{name}&quot; cargadas en el proyecto! ¿Desea quitarlas antes de eliminar la base de datos &quot;{name}&quot;?</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="793"/>
+        <location filename="../qgiscloudplugindialog.py" line="794"/>
         <source>Deletion of database &quot;{name}&quot; interrupted!</source>
         <translation>¡Se ha interrumpido la eliminación de la base de datos &quot;{name}&quot;!</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="799"/>
+        <location filename="../qgiscloudplugindialog.py" line="800"/>
         <source>Do you want to delete the database &quot;%s&quot;?</source>
         <translation>¿Desea eliminar la base de datos &quot;%s&quot;?</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="926"/>
+        <location filename="../qgiscloudplugindialog.py" line="927"/>
         <source>Your actual project has changes. Do you want to save the project?</source>
         <translation>El proyecto actual tiene cambios. ¿Desea guardarlo?</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="949"/>
+        <location filename="../qgiscloudplugindialog.py" line="950"/>
         <source>Delete QGIS Cloud map.</source>
         <translation>Eliminar el mapa de QGIS Cloud.</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="950"/>
+        <location filename="../qgiscloudplugindialog.py" line="951"/>
         <source>Do you want to delete the map &quot;%s&quot;?</source>
         <translation>¿Desea eliminar el mapa &quot;%s&quot;?</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="973"/>
+        <location filename="../qgiscloudplugindialog.py" line="974"/>
         <source>Deletion of map &quot;{name}&quot; interrupted!</source>
         <translation>¡Se ha interrumpido la eliminación del mapa &quot;{name}&quot;!</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1342"/>
+        <location filename="../qgiscloudplugindialog.py" line="1240"/>
         <source>  -  %s (%s)
 </source>
         <translation>  -  %s (%s)
 </translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="612"/>
+        <location filename="../qgiscloudplugindialog.py" line="613"/>
         <source>Due to the GDPR qgiscloud.com has a new &lt;a href=&apos;http://qgiscloud.com/en/pages/privacy&apos;&gt; Privacy Policy &lt;/a&gt;.
                                 To continue using qgiscloud.com, you must accept the new policy. </source>
         <translation>Debido al RGPD, qgiscloud.com tiene una nueva &lt;a href='http://qgiscloud.com/es/pages/privacy'&gt;política de privacidad&lt;/a&gt;. Para seguir usando qgiscloud.com, debe aceptar la nueva política. </translation>
@@ -808,30 +976,30 @@ Elimine o sustituya las capas anteriores antes de publicar el mapa.
     <message>
         <location filename="../qgiscloudplugindialog.py" line="1168"/>
         <source>The project has an unknown CRS. Please set a valid map CRS in Project-&gt;Properties...-&gt;CRS before publishing!</source>
-        <translation>El proyecto tiene un SRC desconocido. Establezca un SRC válido en Proyecto -&gt; Propiedades... -&gt; SRC antes de publicar.</translation>
+        <translation type="obsolete">El proyecto tiene un SRC desconocido. Establezca un SRC válido en Proyecto -&gt; Propiedades... -&gt; SRC antes de publicar.</translation>
     </message>
     <message>
         <location filename="../qgiscloudplugindialog.py" line="1204"/>
         <source>The following WMS layer names are not unique: {}. Please make sure the names are unique, then publish the project again. The layer WMS short name can be set in the layer properties dialog under &apos;QGIS Server -&gt; Short name&apos;.</source>
-        <translation>Los siguientes nombres WMS de capa no son únicos: {}. Asegúrese de que los nombres sean únicos y vuelva a publicar el proyecto. El nombre corto WMS de la capa se puede definir en el diálogo de propiedades de la capa, en 'QGIS Server -&gt; Nombre corto'.</translation>
+        <translation type="obsolete">Los siguientes nombres WMS de capa no son únicos: {}. Asegúrese de que los nombres sean únicos y vuelva a publicar el proyecto. El nombre corto WMS de la capa se puede definir en el diálogo de propiedades de la capa, en 'QGIS Server -&gt; Nombre corto'.</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="705"/>
+        <location filename="../qgiscloudplugindialog.py" line="706"/>
         <source>Could not resolve Host Name</source>
         <translation>No se pudo resolver el nombre del host</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="705"/>
+        <location filename="../qgiscloudplugindialog.py" line="706"/>
         <source>Could not access {url}. Please check that the URL is written correctly. The error: was &apos;{e}&apos;</source>
         <translation>No se pudo acceder a {url}. Compruebe que la URL esté bien escrita. El error fue: '{e}'</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="715"/>
+        <location filename="../qgiscloudplugindialog.py" line="716"/>
         <source>No Database</source>
         <translation>No hay ninguna base de datos</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="715"/>
+        <location filename="../qgiscloudplugindialog.py" line="716"/>
         <source>
 To work with QGIS Cloud you need at least one QGIS Cloud database. Creating a database can take a few minutes, please be patient.
 
@@ -844,26 +1012,26 @@ Para trabajar con QGIS Cloud necesita al menos una base de datos de QGIS Cloud. 
 </translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="352"/>
+        <location filename="../qgiscloudplugindialog.py" line="353"/>
         <source>The map name has been changed to &apos;{name}&apos; to conform to allowed characters ({allowed_chars}).</source>
         <translation>El nombre del mapa se ha cambiado a '{name}' para ajustarse a los caracteres permitidos ({allowed_chars}).</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="654"/>
+        <location filename="../qgiscloudplugindialog.py" line="655"/>
         <source>Logged in as {0} ({1})
 Paid until: {2}</source>
         <translation>Sesión iniciada como {0} ({1})
 Pagado hasta: {2}</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="683"/>
+        <location filename="../qgiscloudplugindialog.py" line="684"/>
         <source>Invalid authentication token</source>
         <translation>Token de autenticación no válido</translation>
     </message>
     <message>
         <location filename="../qgiscloudplugindialog.py" line="1190"/>
         <source>The following layer names do contain non allowed characters like &apos;, . : ;&apos; : {}. Please rename the layers and save the project before publishing.</source>
-        <translation>Los siguientes nombres de capa contienen caracteres no permitidos como ', . : ;': {}. Cambie el nombre de las capas y guarde el proyecto antes de publicar.</translation>
+        <translation type="obsolete">Los siguientes nombres de capa contienen caracteres no permitidos como ', . : ;': {}. Cambie el nombre de las capas y guarde el proyecto antes de publicar.</translation>
     </message>
     <message>
         <location filename="../qgiscloudplugindialog.py" line="1197"/>
@@ -872,7 +1040,7 @@ Pagado hasta: {2}</translation>
 {}
 
 Please rename the layers and/or the groups and save the project before publishing.</source>
-        <translation>Los siguientes nombres de capa o de grupo no son únicos en el proyecto:
+        <translation type="obsolete">Los siguientes nombres de capa o de grupo no son únicos en el proyecto:
 
 {}
 
@@ -881,20 +1049,20 @@ Cambie el nombre de las capas o de los grupos y guarde el proyecto antes de publ
     <message>
         <location filename="../qgiscloudplugindialog.py" line="1213"/>
         <source>The layer(s) {layerlist} have user defined CRS. The use of user defined CRS is not supported. Please correct the CRS before publishing!</source>
-        <translation>Las capas {layerlist} tienen un SRC definido por el usuario, que no es compatible. ¡Corrija el SRC antes de publicar!</translation>
+        <translation type="obsolete">Las capas {layerlist} tienen un SRC definido por el usuario, que no es compatible. ¡Corrija el SRC antes de publicar!</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1421"/>
+        <location filename="../qgiscloudplugindialog.py" line="1319"/>
         <source>QGIS Cloud supports only Authority EPSG, IAU_2015 or ESRI reference systems</source>
         <translation>QGIS Cloud solo admite sistemas de referencia de las autoridades EPSG, IAU_2015 o ESRI</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1565"/>
+        <location filename="../qgiscloudplugindialog.py" line="1463"/>
         <source>Table name too long</source>
         <translation>Nombre de tabla demasiado largo</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1565"/>
+        <location filename="../qgiscloudplugindialog.py" line="1463"/>
         <source>The name of table
 
 {table_name}
@@ -913,7 +1081,7 @@ tiene más de 62 caracteres y no se puede procesar así. Asigne un nombre más c
 </translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="304"/>
+        <location filename="../qgiscloudplugindialog.py" line="305"/>
         <source>You can open the &lt;a href=&apos;{}&apos;&gt; online documentation&lt;/a&gt; here.</source>
         <translation>Puede abrir la &lt;a href='{}'&gt;documentación en línea&lt;/a&gt; aquí.</translation>
     </message>
@@ -925,7 +1093,7 @@ tiene más de 62 caracteres y no se puede procesar así. Asigne un nombre más c
     &apos;Project -&gt; Properties... -&gt; CRS&apos;
 
     and set the map CRS to {layerCRS}. Continue publishing?</source>
-        <translation>
+        <translation type="obsolete">
 El SRC de la capa de fondo '{layerName}' es distinto del SRC del mapa. Esto significa que la capa se reproyectará en el mapa publicado y, por tanto, el mapa web será lento. Para mejorarlo y que el mapa web sea más rápido, vaya a
 
 'Proyecto -&gt; Propiedades... -&gt; SRC'
@@ -933,7 +1101,7 @@ El SRC de la capa de fondo '{layerName}' es distinto del SRC del mapa. Esto sign
 y establezca el SRC del mapa en {layerCRS}. ¿Desea continuar con la publicación?</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1254"/>
+        <location filename="../qgiscloudplugindialog.py" line="1152"/>
         <source>
     The name of the QGIS project
 
@@ -948,19 +1116,44 @@ El nombre del proyecto de QGIS
 no es válido. Tiene la extensión 'qgs.qgz', que no está permitida. Corrija el nombre del proyecto y vuelva a publicarlo.</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1273"/>
+        <location filename="../qgiscloudplugindialog.py" line="1171"/>
         <source>Map {} successfully published</source>
         <translation>El mapa {} se ha publicado correctamente</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1383"/>
+        <location filename="../qgiscloudplugindialog.py" line="1281"/>
         <source>Layer error</source>
         <translation>Error de capa</translation>
     </message>
     <message>
-        <location filename="../qgiscloudplugindialog.py" line="1383"/>
+        <location filename="../qgiscloudplugindialog.py" line="1281"/>
         <source>Error accessing the layer:{}</source>
         <translation>Error al acceder a la capa: {}</translation>
+    </message>
+    <message>
+        <location filename="../qgiscloudplugindialog.py" line="1110"/>
+        <source>Project cannot be published yet</source>
+        <translation>El proyecto todavía no se puede publicar</translation>
+    </message>
+    <message>
+        <location filename="../qgiscloudplugindialog.py" line="1112"/>
+        <source>Please fix the problems above, save the project and publish again.</source>
+        <translation>Corrija los problemas indicados arriba, guarde el proyecto y vuelva a publicarlo.</translation>
+    </message>
+    <message>
+        <location filename="../qgiscloudplugindialog.py" line="1117"/>
+        <source>Check before publishing</source>
+        <translation>Comprobación antes de publicar</translation>
+    </message>
+    <message>
+        <location filename="../qgiscloudplugindialog.py" line="1119"/>
+        <source>The map can be published, but some parts may not work as expected. Publish anyway?</source>
+        <translation>El mapa se puede publicar, pero puede que algunas partes no funcionen como se espera. ¿Publicar de todos modos?</translation>
+    </message>
+    <message>
+        <location filename="../qgiscloudplugindialog.py" line="1120"/>
+        <source>Publish anyway</source>
+        <translation>Publicar de todos modos</translation>
     </message>
 </context>
 <context>
